@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv generator-info-name="EPG-AutoAdjusted" date="20261223143752 -0300">
+<tv generator-info-name="EPG-AutoAdjusted" date="20261223145735 -0300">
   <channel id="ae.br">
     <display-name>A&amp;E</display-name>
     <display-name>A&amp;E.co</display-name>
@@ -50577,14 +50577,6 @@
     <display-name>YUPI (4K UHD)</display-name>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/74/28745416_92263648AE3BDA5D.png" />
   </channel>
-  <programme start="20261223120500 -0300" stop="20261223125500 -0300" channel="ae.br">
-    <title lang="pt">Acumuladores Compulsivos</title>
-    <sub-title lang="pt">Martha</sub-title>
-    <desc lang="pt">Após uma decepção amorosa, problemas de saúde e a falta de abastecimento de água na sua casa, Martha começou a descuidar da sua higiene pessoal e acumular lixo.</desc>
-    <category lang="pt">SERIES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000062726_epg.jpg" />
-    <episode-num system="xmltv_ns">12.148.</episode-num>
-  </programme>
   <programme start="20261223125500 -0300" stop="20261223142500 -0300" channel="ae.br">
     <title lang="pt">Acumuladores Compulsivos</title>
     <sub-title lang="pt">Bob</sub-title>
@@ -51124,13 +51116,12 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117447_epg.jpg" />
     <episode-num system="xmltv_ns">1.28.</episode-num>
   </programme>
-  <programme start="20261223122600 -0300" stop="20261223125200 -0300" channel="adultswim.br">
-    <title lang="pt">Dragon Ball Daima</title>
-    <sub-title lang="pt">Awakening</sub-title>
-    <desc lang="pt">Uma nova e misteriosa ameaça tomou conhecimento da derrota de Babidi e Majin Buu. É feito um desejo que transforma Goku e a maioria dos personagens em versões chibi de seus antigos eus.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116658_epg.jpg" />
-    <episode-num system="xmltv_ns">0.17.</episode-num>
+  <programme start="20261225145500 -0300" stop="20261225152000 -0300" channel="ae.br">
+    <title lang="pt">Polícia Em Ação</title>
+    <desc lang="pt">Um homem foge da polícia na Carolina do Sul, de um motorista bêbado no Arizona e de um carro em chamas na Flórida.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117447_epg.jpg" />
+    <episode-num system="xmltv_ns">1.29.</episode-num>
   </programme>
   <programme start="20261223125200 -0300" stop="20261223131600 -0300" channel="adultswim.br">
     <title lang="pt">Dragon Ball Z</title>
@@ -52177,6 +52168,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116997_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
+  <programme start="20261225144000 -0300" stop="20261225150600 -0300" channel="adultswim.br">
+    <title lang="pt">Haikyu!!</title>
+    <sub-title lang="pt">Formidable Opponents</sub-title>
+    <desc lang="pt">O intercolegial começa no próximo mês. Karasuno está pensativo e a tensão aumenta. Eles treinam individualmente e, com visão de equipe, ficam mais motivados. Enquanto isso, as chaves das eliminatórias são an...</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116873_epg.jpg" />
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="agro.br">
     <title lang="pt">Sabor &amp; Arte</title>
     <desc lang="pt">O programa mescla a ótima gastronomia com participações artísticas especiais.</desc>
@@ -53203,12 +53202,6 @@
     <desc lang="pt">Bella Swan muda-se para uma pequena cidade e se apaixona por Edward Cullen, um colega misterioso cujo segredo coloca sua vida em perigo.</desc>
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000773385_epg.jpg" />
-  </programme>
-  <programme start="20261223115500 -0300" stop="20261223124500 -0300" channel="amcseries.br">
-    <title lang="pt">Crime Real - Isso Aconteceu Aqui? : Angier, Carolina do Norte</title>
-    <desc lang="pt">Um homem alega ter atirado no ex-marido de sua filha em legítima defesa. Após os investigadores encerrarem o caso, a família de Christian descobre evidências de que o homicídio não foi justificado.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/43/28439175_4b6dabe7df78057e35d5edca9961943c.jpg" />
-    <episode-num system="xmltv_ns">0.8.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133500 -0300" channel="amcseries.br">
     <title lang="pt">TURN: Washington's Spies : Forjar no Vale</title>
@@ -54477,14 +54470,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000095792_epg.jpg" />
     <episode-num system="xmltv_ns">2.6.</episode-num>
   </programme>
-  <programme start="20261223115500 -0300" stop="20261223125000 -0300" channel="axn.br">
-    <title lang="pt">C.S.I. Miami</title>
-    <sub-title lang="pt">Pirated</sub-title>
-    <desc lang="pt">A equipe investiga uma nova forma de pirataria depois que seis corpos amarrados são encontrados flutuando no oceano na costa de Miami.</desc>
-    <category lang="pt">SERIES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000061897_epg.jpg" />
-    <episode-num system="xmltv_ns">2.8.</episode-num>
-  </programme>
   <programme start="20261223125000 -0300" stop="20261223134500 -0300" channel="axn.br">
     <title lang="pt">C.S.I. Miami</title>
     <sub-title lang="pt">After The Fall</sub-title>
@@ -54939,12 +54924,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000061897_epg.jpg" />
     <episode-num system="xmltv_ns">4.9.</episode-num>
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223125500 -0300" channel="band.br">
-    <title lang="pt">Jogo Aberto - Debate</title>
-    <desc lang="pt">Notícias, debates diários e tudo o que você precisa saber sobre o futebol e os demais esportes no Brasil e ao redor do mundo.</desc>
-    <category lang="pt">CANAIS ABERTOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000066241_epg.jpg" />
-    <episode-num system="xmltv_ns">81.356.</episode-num>
+  <programme start="20261225144000 -0300" stop="20261225153000 -0300" channel="axn.br">
+    <title lang="pt">C.S.I. Miami</title>
+    <sub-title lang="pt">Backstabbers</sub-title>
+    <desc lang="pt">Quando a suspeita de ser terrorista, Sonya Barak, se torna o próximo alvo de seus companheiros, ela tenta fugir, e Horatio arma para tentar capturá-la, tanto para protegê-la quando para levá-la a justiça.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000061897_epg.jpg" />
+    <episode-num system="xmltv_ns">4.10.</episode-num>
   </programme>
   <programme start="20261223125500 -0300" stop="20261223153000 -0300" channel="band.br">
     <title lang="pt">Al-Ahli x Al-Nassr - Ao Vivo</title>
@@ -55566,13 +55552,6 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082120_epg.jpg" />
     <episode-num system="xmltv_ns">83.358.</episode-num>
-  </programme>
-  <programme start="20261223120000 -0300" stop="20261223124500 -0300" channel="bandsports.br">
-    <title lang="pt">G4 - Ao Vivo</title>
-    <desc lang="pt">Mesa-redonda com um quarteto para lá de afiado. Nossos apresentadores vão debater e provocar o torcedor de futebol com muita elegância e equilíbrio.</desc>
-    <category lang="pt">ESPORTES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000105578_epg.jpg" />
-    <episode-num system="xmltv_ns">11.356.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223150000 -0300" channel="bandsports.br">
     <title lang="pt">Final - Ao Vivo</title>
@@ -59022,42 +59001,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114477_epg.jpg" />
     <episode-num system="xmltv_ns">0.358.</episode-num>
   </programme>
-  <programme start="20261223123200 -0300" stop="20261223123900 -0300" channel="boxkids.br">
-    <title lang="pt">Esse É o Bicho! : Sabiá-Laranjeira</title>
-    <desc lang="pt">Entre sons e histórias, o sabiá-laranjeira revela a harmonia da vida que ecoa entre natureza e cidade, mostrando que cada canto guarda um convite ao cuidado e à escuta.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/70/23702839_e27aea7b3a6f0c8f96cf789af573ded6.jpg" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261223123900 -0300" stop="20261223124000 -0300" channel="boxkids.br">
-    <title lang="pt">Grandes Pequeninos - Babies : Cartas</title>
-    <desc lang="pt">Brincar sozinho muitas vezes pode ser divertido, mas pode ser muito melhor brincar com um amigo; Zazá e Lola aprendem que juntas podem construir algo ainda maior.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/96/20965365_7F9202BDE31AE03A.jpg" />
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261223124000 -0300" stop="20261223124200 -0300" channel="boxkids.br">
-    <title lang="pt">Grandes Pequeninos - Babies : Banho</title>
-    <desc lang="pt">As irmãs Zazá e Lola se divertem a valer dando banho no cachorro. Porém, outro animal também toma um banho devido ao seu mau comportamento.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/96/20965363_A9EFFB0FF8859F6D.jpg" />
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261223124200 -0300" stop="20261223124300 -0300" channel="boxkids.br">
-    <title lang="pt">Grandes Pequeninos - Babies : Banho</title>
-    <desc lang="pt">As irmãs Zazá e Lola se divertem a valer dando banho no cachorro. Porém, outro animal também toma um banho devido ao seu mau comportamento.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/96/20965363_A9EFFB0FF8859F6D.jpg" />
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261223124300 -0300" stop="20261223124500 -0300" channel="boxkids.br">
-    <title lang="pt">Grandes Pequeninos - Babies : Emoji</title>
-    <desc lang="pt">Zazá e Lola adoram desenhar, mais ainda quando seus pais entram na brincadeira. Com desenhos simples, a família se diverte por meio de uma forma não usual de comunicação.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/97/20973353_89A26501C8F6A35C.jpg" />
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-  </programme>
-  <programme start="20261223124500 -0300" stop="20261223125200 -0300" channel="boxkids.br">
-    <title lang="pt">Ding-Ding Pula : Cachorro</title>
-    <desc lang="pt">Por querer muito um cãozinho, Ding-Ding começa a brincar com um cachorro invisível.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/81/22816450_7a8f3fbb90baa14c22a1a60ccb9fc490.jpg" />
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
   <programme start="20261223125200 -0300" stop="20261223130000 -0300" channel="boxkids.br">
     <title lang="pt">Ding-Ding Pula : Polos</title>
     <desc lang="pt">Em um dia frio, Ding-Ding e seus amigos aprendem mais sobre como funciona nosso planeta.</desc>
@@ -61944,6 +61887,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/78/23783948_fce0b400eddc43ae091990761079eb94.jpg" />
     <episode-num system="xmltv_ns">1.5.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="boxkids.br">
+    <title lang="pt">Júlio e Verne - Os Irmãos Gemiais : As Mensagens da Gente</title>
+    <desc lang="pt">A mãe de Robinho sai para fazer compras e deixa um bilhete avisando onde foi. Robinho, no entanto, não sabe ler, e os gêmeos decidem levá-lo até a Fenícia, onde o primeiro alfabeto foi criado.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/18/35/18356035_F602B565E146CE21.jpg" />
+    <episode-num system="xmltv_ns">2016.0.</episode-num>
+  </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="c3tv.br">
     <title lang="pt">Sucesso No Campo</title>
     <desc lang="pt">Traz as principais notícias para informar e ajudar o agropecuarista a tomar decisões sobre seu negócio.</desc>
@@ -64318,6 +64267,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/13/12/13122324_880655CFA1F99FFC.jpg" />
     <episode-num system="xmltv_ns">2020.0.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="canaldocriador.br">
+    <title lang="pt">Planeta Campo</title>
+    <desc lang="pt">Programa jornalístico com foco em ações de sustentabilidade e indicadores ESG. Grandes reportagens, notícias, entrevistas e debates. Informações para apoiar o produtor rural a plantar e criar com olhar para o futuro.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/14/40/14406253_BF9B5D7B4F307463.jpg" />
+    <episode-num system="xmltv_ns">2021.0.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="canaleducacao.br">
     <title lang="pt">Sementes da Educação</title>
     <desc lang="pt">Conheça escolas que, com poucos recursos, conseguiram inovar os métodos educacionais.</desc>
@@ -65036,6 +64991,13 @@
     <desc lang="pt">Passado da Hora é uma série de comédia animada que mistura técnicas diversas para abordar temas da história do Brasil com humor, artes, mapas e culinária, em estilo de almanaque.</desc>
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115563_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="canaleducacao.br">
+    <title lang="pt">Minha Casa, Nosso Mundo</title>
+    <desc lang="pt">Uma aldeia Pataxó, um circo paulista ou uma fazenda baiana são alguns dos destinos de 13 crianças que vivem experiências únicas quando partem para conhecer a casa, oshábitos e a cultura umas das outras.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117515_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="canalgov.br">
@@ -67017,11 +66979,19 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081387_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
-  <programme start="20261223123500 -0300" stop="20261223125200 -0300" channel="carastv.br">
-    <title lang="pt">Caras Cozinha do Campo : Bolo de Laranja</title>
-    <desc lang="pt">Programa celebra o empreendedorismo feminino e o Brasil rural. Produtoras rurais preparam receitas típicas e compartilham suas trajetórias, desafios e conquistas no agronegócio.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/63/28638560_fe09f5f1249a4347a7df4dc03bf4a977.jpg" />
-    <episode-num system="xmltv_ns">0.9.</episode-num>
+  <programme start="20261225144300 -0300" stop="20261225145500 -0300" channel="cancaonova.br">
+    <title lang="pt">O Poder da Palavra</title>
+    <desc lang="pt">Na leitura da Palavra de Deus temos a oportunidade de sermos curados e restaurados. Na Palavra, Deus fala conosco e nos comunica Sua Sabedoria.</desc>
+    <category lang="pt">CANAIS ABERTOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116119_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
+  </programme>
+  <programme start="20261225145500 -0300" stop="20261225153000 -0300" channel="cancaonova.br">
+    <title lang="pt">Terço da Misericórdia</title>
+    <desc lang="pt">Recitação do terço da misericórdia e meditação de um trecho do diário de Santa Faustina.</desc>
+    <category lang="pt">CANAIS ABERTOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082300_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223125200 -0300" stop="20261223130900 -0300" channel="carastv.br">
     <title lang="pt">Caras Doc Internacional : Natalie Portman</title>
@@ -68013,21 +67983,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/74/23746372_899417f77cd2dee0982bc2e1480e68df.jpg" />
     <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
-  <programme start="20261223122900 -0300" stop="20261223124000 -0300" channel="cartoon.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">O Episódio do Gorila</sub-title>
-    <desc lang="pt">Mutano se transforma em um gorila barulhento e assustador e se recusa a voltar ao normal, deixando Robin maluco. Quando ele assume a liderança dos Titãs, o caos se instala.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072363_epg.jpg" />
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-  </programme>
-  <programme start="20261223124000 -0300" stop="20261223125100 -0300" channel="cartoon.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">Caça Aos Ovos</sub-title>
-    <desc lang="pt">Robin não se conforma por não ter conseguido encontrar um ovo de Páscoa quando era criança. Assim, os Titãs vão a Gotham para solucionar o mistério.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072363_epg.jpg" />
-    <episode-num system="xmltv_ns">5.276.</episode-num>
+  <programme start="20261225144200 -0300" stop="20261225145900 -0300" channel="carastv.br">
+    <title lang="pt">Caras Business : Ana Winckler</title>
+    <desc lang="pt">Entrevista com Ana Winckler, psicóloga, mentora e especialista em cultura organizacional. Com mais de 25 anos em multinacionais, é autora de "A Cor Dar" e fundadora da Prisma Consultoria, focando em saúde emocional e no futuro do trabalho.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/54/28549540_79298e1f077922c3242a6ca09d094a6e.jpg" />
+    <episode-num system="xmltv_ns">0.102.</episode-num>
   </programme>
   <programme start="20261223125100 -0300" stop="20261223130200 -0300" channel="cartoon.br">
     <title lang="pt">Os Jovens Titãs em Ação</title>
@@ -70051,21 +70011,21 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117499_epg.jpg" />
     <episode-num system="xmltv_ns">0.12.</episode-num>
   </programme>
-  <programme start="20261223123700 -0300" stop="20261223124500 -0300" channel="cartoonito.br">
-    <title lang="pt">Booba</title>
-    <sub-title lang="pt">Disfarce de Halloween</sub-title>
-    <desc lang="pt">Booba e seus amigos escolheram fantasias idênticas para o Halloween! Será que isso vai atrapalhar a diversão? Veja o novo episódio para descobrir!</desc>
+  <programme start="20261225144400 -0300" stop="20261225145600 -0300" channel="cartoon.br">
+    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
+    <sub-title lang="pt">A Tripa</sub-title>
+    <desc lang="pt">A barriga de Richard ganha vida e Anais deve escolher entre ela e seu pai.</desc>
     <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117263_epg.jpg" />
-    <episode-num system="xmltv_ns">4.8.</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117499_epg.jpg" />
+    <episode-num system="xmltv_ns">0.13.</episode-num>
   </programme>
-  <programme start="20261223124500 -0300" stop="20261223125200 -0300" channel="cartoonito.br">
-    <title lang="pt">Booba</title>
-    <sub-title lang="pt">O Paciente</sub-title>
-    <desc lang="pt">Booba pegou uma doença estranha e a Doutora Twinkle fará de tudo para curá-lo! O que será que causou isso? Descubra no novo episódio!</desc>
+  <programme start="20261225145600 -0300" stop="20261225150700 -0300" channel="cartoon.br">
+    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
+    <sub-title lang="pt">A Professora</sub-title>
+    <desc lang="pt">Gumball busca se vingar da Srta. Simian após punição por causa da calculadora.</desc>
     <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117263_epg.jpg" />
-    <episode-num system="xmltv_ns">4.10.</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117499_epg.jpg" />
+    <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
   <programme start="20261223125200 -0300" stop="20261223125900 -0300" channel="cartoonito.br">
     <title lang="pt">Booba</title>
@@ -72963,6 +72923,22 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110135_epg.jpg" />
     <episode-num system="xmltv_ns">1.63.</episode-num>
   </programme>
+  <programme start="20261225144400 -0300" stop="20261225145600 -0300" channel="cartoonito.br">
+    <title lang="pt">Batwheels</title>
+    <sub-title lang="pt">Dupla Di-não-mica</sub-title>
+    <desc lang="pt">Quando Snowy e Jestah se unem para realizar um plano misterioso com frutas congeladas raras, a Batwing e o Buff decidem enfrentar a dupla, mas a Batwing decide realizar a missão sozinha, colocando ela e Buff em perigo.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110135_epg.jpg" />
+    <episode-num system="xmltv_ns">0.39.</episode-num>
+  </programme>
+  <programme start="20261225145600 -0300" stop="20261225150300 -0300" channel="cartoonito.br">
+    <title lang="pt">Grizzy e os Lemmings</title>
+    <sub-title lang="pt">A Odisseia Por Grizzy</sub-title>
+    <desc lang="pt">Os Lemmings encontram a cabana de cabeça pra baixo. Parece que aconteceu uma batalha épica lá.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081059_epg.jpg" />
+    <episode-num system="xmltv_ns">3.283.</episode-num>
+  </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="cbi.br">
     <title lang="pt">Mensagem Amiga</title>
     <desc lang="pt">Mensagem do Bispo Macedo, onde apresenta testemunho de pessoas que estavam com muitas dificuldades e através da fé conseguiram alcancar seus objetivos e molhorar suas vidas.</desc>
@@ -74266,18 +74242,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000095545_epg.jpg" />
     <episode-num system="xmltv_ns">83.358.</episode-num>
   </programme>
-  <programme start="20261223123500 -0300" stop="20261223124000 -0300" channel="cheftv.br">
-    <title lang="pt">Do Mar ao Pomar</title>
-    <desc lang="pt">Especialistas dão dicas úteis do que fazer na cozinha, como saber se o peixe está fresco, como fazer compras e escolher o corte da carne.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/50/19504083_2ED01B289134E300.jpg" />
-    <episode-num system="xmltv_ns">2014.0.</episode-num>
-  </programme>
-  <programme start="20261223124000 -0300" stop="20261223125500 -0300" channel="cheftv.br">
-    <title lang="pt">Rota do Vinho</title>
-    <desc lang="pt">O programa mergulha no universo dos vinhos e traz as melhores dicas, acompanhamentos, ocasiões, locais e tudo ligado à bebida que mais atrai curiosos e admiradores.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/50/19504089_72F057215833E1C1.jpg" />
-    <episode-num system="xmltv_ns">2014.0.</episode-num>
-  </programme>
   <programme start="20261223125500 -0300" stop="20261223131500 -0300" channel="cheftv.br">
     <title lang="pt">Padoca no Vidigal</title>
     <desc lang="pt">Carismático chef Pierre compartilha suas técnicas e segredos para preparar pães artesanais e croissants irresistíveis, sempre com dicas práticas para quem ama panificação. Entre uma fornada e outra, ele convida a conhecer o Vidigal.</desc>
@@ -75390,6 +75354,18 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/50/19504087_0ACC53732741580A.jpg" />
     <episode-num system="xmltv_ns">2014.0.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225145000 -0300" channel="cheftv.br">
+    <title lang="pt">Drink Story</title>
+    <desc lang="pt">Jornada pelos bastidores do restaurante Josephine, onde um habilidoso barman revela histórias cativantes de diversos drinks clássicos.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/48/23482303_098afb4ce208880626f53b5e8155ed0e.jpg" />
+    <episode-num system="xmltv_ns">2023.0.</episode-num>
+  </programme>
+  <programme start="20261225145000 -0300" stop="20261225150500 -0300" channel="cheftv.br">
+    <title lang="pt">Nosso Chef</title>
+    <desc lang="pt">Chefs de estilos diferentes ensinam receitas criativas e práticas para o dia a dia. Eles selecionam um ingrediente e ensinam como usá-lo em receitas diferenciadas, mostrando como o alimento se adapta aos mais diversos tipos de preparos e combinações.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/49/19494735_DDAFE2A78B360824.jpg" />
+    <episode-num system="xmltv_ns">2014.0.</episode-num>
+  </programme>
   <programme start="20261223121100 -0300" stop="20261223134700 -0300" channel="cinemax.br">
     <title lang="pt">Fogo Contra Fogo</title>
     <desc lang="pt">Após presenciar um duplo homicídio, o bombeiro Jeremy Coleman é forçado a entrar para o programa de proteção à testemunha.</desc>
@@ -75986,6 +75962,13 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113161_epg.jpg" />
     <episode-num system="xmltv_ns">81.358.</episode-num>
+  </programme>
+  <programme start="20261225145500 -0300" stop="20261225150000 -0300" channel="cnnbrasil.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+    <desc lang="pt">Um guia sobre os acontecimentos mais relevantes do mercado financeiro. O espectador pode se informar sobre as expectativas para a abertura do mercado, as oscilações e notícias de destaque sobre a economia global.</desc>
+    <category lang="pt">NOTICIAS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110360_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="cnnbrasilmoney.br">
     <title lang="pt">CNN Agro News - Ao Vivo</title>
@@ -77936,13 +77919,6 @@
     <category lang="pt">ESPORTES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000686329_epg.jpg" />
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223124500 -0300" channel="cultura.br">
-    <title lang="pt">Jornal da Tarde</title>
-    <desc lang="pt">Apresentado por Aldo Quiroga e Joyce Ribeiro, o Jornal da Tarde traz um olhar mais atento para temas de interesse de toda a família, como saúde, educação, consumo e mobilidade.</desc>
-    <category lang="pt">CANAIS ABERTOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000097962_epg.jpg" />
-    <episode-num system="xmltv_ns">81.356.</episode-num>
-  </programme>
   <programme start="20261223124500 -0300" stop="20261223130000 -0300" channel="cultura.br">
     <title lang="pt">Cocoricó na Cidade</title>
     <desc lang="pt">Nesta fase, que conta com 26 episódios semanais, todos com direito a clipes musicais, a Turminha continua hospedada no apartamento do primo João, que mora com seus pais, Dora e Noel, e seu irmão Rodolfinho.</desc>
@@ -78884,6 +78860,13 @@
     <desc lang="pt">Histórias de crianças migrantes que vivem em diferentes regiões do Brasil. Por meio de brincadeiras, elas mostram sua cultura, suas comidas favoritas e revelam o que é mais legal em ser criança.</desc>
     <category lang="pt">CANAIS ABERTOS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000751154_epg.jpg" />
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="cultura.br">
+    <title lang="pt">Quintal TV</title>
+    <desc lang="pt">Com uma linguagem lúdica e leve, Quintal TV trata de um diferente tema contemporâneo por episódio, pelo olhar diverso de crianças, especialistas e cuidadores.</desc>
+    <category lang="pt">CANAIS ABERTOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000104824_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="curta.br">
     <title lang="pt">A Ética do Silêncio: Sob o Signo do Silêncio da Democracia Racial</title>
@@ -79909,6 +79892,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000071631_epg.jpg" />
     <episode-num system="xmltv_ns">5.11.</episode-num>
   </programme>
+  <programme start="20261225145500 -0300" stop="20261225154500 -0300" channel="discovery.br">
+    <title lang="pt">Largados e Pelados</title>
+    <sub-title lang="pt">Assombrados e Pelados</sub-title>
+    <desc lang="pt">Os especialistas em sobrevivência Trent e Sarah enfrentam seu desafio mais difícil em uma terrível selva no México, um lugar que os moradores acreditam ter espíritos maias.</desc>
+    <category lang="pt">DOCUMENTARIOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000071631_epg.jpg" />
+    <episode-num system="xmltv_ns">5.12.</episode-num>
+  </programme>
   <programme start="20261223120800 -0300" stop="20261223125900 -0300" channel="discoveryhomehealth.br">
     <title lang="pt">Do Velho Ao Novo</title>
     <sub-title lang="pt">Três Gerações</sub-title>
@@ -80381,13 +80372,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119676_epg.jpg" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
-  <programme start="20261223121600 -0300" stop="20261223123800 -0300" channel="discoverykids.br">
-    <title lang="pt">Shasha e Milo</title>
-    <sub-title lang="pt">O Grande Campeão</sub-title>
-    <desc lang="pt">Shasha e Milo são os recém-ativados Guardiões da Ilha Crescente. Imbuídos do poder de transformação entre humano, gato e uma formidável forma híbrida, Shasha e Milo têm a tarefa de proteger a Ilha Cresc...</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113656_epg.jpg" />
-    <episode-num system="xmltv_ns">0.4.</episode-num>
+  <programme start="20261225143900 -0300" stop="20261225153000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Império dos Doces: Batalhas de Inverno</title>
+    <sub-title lang="pt">Banquete de Fim de Ano</sub-title>
+    <desc lang="pt">Os impérios restantes criam bolos hiper-realistas que parecem uma ceia de fim de ano perfeita, mas têm gosto de sobremesa irresistível.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119676_epg.jpg" />
+    <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
   <programme start="20261223123800 -0300" stop="20261223130100 -0300" channel="discoverykids.br">
     <title lang="pt">Três Espiãs Demais</title>
@@ -82335,13 +82326,35 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117922_epg.jpg" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223124800 -0300" channel="discoveryscience.br">
-    <title lang="pt">Códigos e Conspirações</title>
-    <sub-title lang="pt">Las Vegas</sub-title>
-    <desc lang="pt">Conheça os segredos sórdidos de Las Vegas, onde os cassinos mantêm seus clientes jogando - e perdendo. Saiba por que a cidade foi alvo de uma sabotagem nazista e de testes nucleares.</desc>
-    <category lang="pt">DOCUMENTARIOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075552_epg.jpg" />
-    <episode-num system="xmltv_ns">1.0.</episode-num>
+  <programme start="20261225144100 -0300" stop="20261225144600 -0300" channel="discoverykids.br">
+    <title lang="pt">Mini Beat Power Rockers</title>
+    <sub-title lang="pt">Harmonia Entre Irmãos</sub-title>
+    <desc lang="pt">Fuz chega à Creche Arco-íris com seus dois irmãos, e juntos, eles formam uma ótima banda familiar. O Bebê Empresário tenta convencê-los a assinar um contrato, mas eles rejeitam a fama para continuar tocando como ...</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083575_epg.jpg" />
+    <episode-num system="xmltv_ns">2.12.</episode-num>
+  </programme>
+  <programme start="20261225144600 -0300" stop="20261225145100 -0300" channel="discoverykids.br">
+    <title lang="pt">Mini Beat Power Rockers</title>
+    <desc lang="pt">As aventuras cheias de ritmo de um improvável grupo de bebês músicos em uma creche.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083575_epg.jpg" />
+    <episode-num system="xmltv_ns">3.3.</episode-num>
+  </programme>
+  <programme start="20261225145100 -0300" stop="20261225145600 -0300" channel="discoverykids.br">
+    <title lang="pt">Mini Beat Power Rockers</title>
+    <sub-title lang="pt">O Bicho da Fama Parte</sub-title>
+    <desc lang="pt">Nesta divertida série de animação, acompanhe as divertidas aventuras de uma banda de músicos formada por bebês.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083575_epg.jpg" />
+    <episode-num system="xmltv_ns">4.18.</episode-num>
+  </programme>
+  <programme start="20261225145600 -0300" stop="20261225150100 -0300" channel="discoverykids.br">
+    <title lang="pt">Mini Beat Power Rockers</title>
+    <desc lang="pt">Nesta divertida série de animação, acompanhe as divertidas aventuras de uma banda de músicos formada por bebês.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083575_epg.jpg" />
+    <episode-num system="xmltv_ns">4.19.</episode-num>
   </programme>
   <programme start="20261223124800 -0300" stop="20261223133600 -0300" channel="discoveryscience.br">
     <title lang="pt">Os Durões da História</title>
@@ -82846,14 +82859,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000038899_epg.jpg" />
     <episode-num system="xmltv_ns">3.7.</episode-num>
   </programme>
-  <programme start="20261223120000 -0300" stop="20261223124800 -0300" channel="discoverytheater.br">
-    <title lang="pt">Rumo ao Desconhecido</title>
-    <sub-title lang="pt">A Fortuna do Abutre</sub-title>
-    <desc lang="pt">Josh Gates enfrenta as águas revoltas do Oceano Índico em busca do tesouro perdido de Olivier Levasseur, o "Abutre", avaliado em mais de um bilhão de dólares.</desc>
-    <category lang="pt">DOCUMENTARIOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087024_epg.jpg" />
-    <episode-num system="xmltv_ns">5.16.</episode-num>
-  </programme>
   <programme start="20261223124800 -0300" stop="20261223133600 -0300" channel="discoverytheater.br">
     <title lang="pt">Mistérios No Museu</title>
     <sub-title lang="pt">O Violino do Titanic</sub-title>
@@ -83351,14 +83356,6 @@
     <category lang="pt">DOCUMENTARIOS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000069250_epg.jpg" />
     <episode-num system="xmltv_ns">0.10.</episode-num>
-  </programme>
-  <programme start="20261223120000 -0300" stop="20261223124500 -0300" channel="discoveryturbo.br">
-    <title lang="pt">Viciado em Motores</title>
-    <sub-title lang="pt">Motor do FSO Syrena</sub-title>
-    <desc lang="pt">O engenheiro Jimmy de Ville viaja para Varsóvia, capital da Polônia, em busca do lendário motor que move um carro da era comunista.</desc>
-    <category lang="pt">DOCUMENTARIOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078388_epg.jpg" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133000 -0300" channel="discoveryturbo.br">
     <title lang="pt">Dupla do Barulho Ao Resgate</title>
@@ -83923,14 +83920,6 @@
     <category lang="pt">DOCUMENTARIOS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000069249_epg.jpg" />
     <episode-num system="xmltv_ns">4.7.</episode-num>
-  </programme>
-  <programme start="20261223122400 -0300" stop="20261223124800 -0300" channel="discoveryworld.br">
-    <title lang="pt">Vende-se Pântano</title>
-    <sub-title lang="pt">Os Reis do Bagre</sub-title>
-    <desc lang="pt">Catfish Jack e sua filha Amanda adoram pescar bagres com as mãos. Cansados de arrastar seu barco até o lago, eles procuram uma casa que acomode a família e seja um acampamento para pesca de bagres.</desc>
-    <category lang="pt">DOCUMENTARIOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075191_epg.jpg" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261223124800 -0300" stop="20261223131200 -0300" channel="discoveryworld.br">
     <title lang="pt">Casas de Férias Incríveis</title>
@@ -84783,6 +84772,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000091127_epg.jpg" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
+  <programme start="20261225144800 -0300" stop="20261225151200 -0300" channel="discoveryworld.br">
+    <title lang="pt">Viciados em Viagens</title>
+    <sub-title lang="pt">Alasca</sub-title>
+    <desc lang="pt">David Arquette e Mike McGuiness vão para o grande norte branco, o Alasca.</desc>
+    <category lang="pt">DOCUMENTARIOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101347_epg.jpg" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
   <programme start="20261223120000 -0300" stop="20261223180000 -0300" channel="dogtv.br">
     <title lang="pt">Programação Dog TV</title>
     <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
@@ -85551,36 +85548,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/27/28/27282068_3f47ee58842d75aa6381bd2535c09a0d.jpg" />
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261223123028 -0300" stop="20261223124545 -0300" channel="dumdum.br">
-    <title lang="pt">O Show da Luna!</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000111874_epg.jpg" />
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261223124545 -0300" stop="20261223124916 -0300" channel="dumdum.br">
-    <title lang="pt">Malu Na Cidade Das Emoções</title>
-    <sub-title lang="pt">O Ciúmes</sub-title>
-    <desc lang="pt">Neste episódio, malu está se sentindo muito eufórica e vai até a cidade das emoções conhecer a euforia.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112317_epg.jpg" />
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261223124916 -0300" stop="20261223125216 -0300" channel="dumdum.br">
-    <title lang="pt">Malu Na Cidade Das Emoções</title>
-    <sub-title lang="pt">Videoclipe Do Ciúmes</sub-title>
-    <desc lang="pt">Neste episódio, malu está se sentindo muito eufórica e vai até a cidade das emoções conhecer a euforia.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112317_epg.jpg" />
-    <episode-num system="xmltv_ns">0.16.</episode-num>
-  </programme>
-  <programme start="20261223125216 -0300" stop="20261223125612 -0300" channel="dumdum.br">
-    <title lang="pt">Malu Na Cidade Das Emoções</title>
-    <sub-title lang="pt">O Alívio</sub-title>
-    <desc lang="pt">Neste episódio, malu está se sentindo muito eufórica e vai até a cidade das emoções conhecer a euforia.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112317_epg.jpg" />
-    <episode-num system="xmltv_ns">2.0.</episode-num>
+  <programme start="20261225144000 -0300" stop="20261225150500 -0300" channel="dreamworks.br">
+    <title lang="pt">As Épicas Aventuras do Capitão Cueca : Capitão Cueca e a Importunante...</title>
+    <desc lang="pt">O último gibi dos garotos inspira o professor de espanhol a se tornar um super-herói com poderes do outro mundo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/27/41/27413170_184e83aa7c6a1fb7e7b750aaaf852234.jpg" />
+    <episode-num system="xmltv_ns">0.7.</episode-num>
   </programme>
   <programme start="20261223125612 -0300" stop="20261223130007 -0300" channel="dumdum.br">
     <title lang="pt">Malu Na Cidade Das Emoções</title>
@@ -88738,6 +88710,29 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114091_epg.jpg" />
     <episode-num system="xmltv_ns">1.11.</episode-num>
   </programme>
+  <programme start="20261225144033 -0300" stop="20261225144228 -0300" channel="dumdum.br">
+    <title lang="pt">Tina Curiosa</title>
+    <sub-title lang="pt">Porque Temos Que Comer Legumes?</sub-title>
+    <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114091_epg.jpg" />
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261225144228 -0300" stop="20261225144550 -0300" channel="dumdum.br">
+    <title lang="pt">Tina Curiosa</title>
+    <sub-title lang="pt">O Que É Um Arco Íris?</sub-title>
+    <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114091_epg.jpg" />
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+  </programme>
+  <programme start="20261225144550 -0300" stop="20261225150120 -0300" channel="dumdum.br">
+    <title lang="pt">Mundo de Kaboo</title>
+    <desc lang="pt">Hoje vamos fazer arte usando números e letras como base do desenho. Essa é uma ótima atividade para trabalharmos a nossa criatividade.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112661_epg.jpg" />
+    <episode-num system="xmltv_ns">0.59.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="dw.br">
     <title lang="pt">RPM</title>
     <desc lang="pt">Programa sobre el automóvil y la movilidad.</desc>
@@ -91852,6 +91847,12 @@
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000686343_epg.jpg" />
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225162000 -0300" channel="eurochannel.br">
+    <title lang="pt">Só Você</title>
+    <desc lang="pt">Na véspera de seu casamento, uma jovem conhece o amor de sua vida. E eles decidem passar a noite inteira juntos.</desc>
+    <category lang="pt">FILMES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000686343_epg.jpg" />
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="fashiontv.br">
     <title lang="pt">Fashion Week</title>
     <desc lang="pt">Miami, Estados Unidos  Primavera Verão 2025  Leslie Amon  Monday Swim Shan</desc>
@@ -93327,12 +93328,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000094159_epg.jpg" />
     <episode-num system="xmltv_ns">3.5.</episode-num>
   </programme>
-  <programme start="20261223115500 -0300" stop="20261223125500 -0300" channel="filmarts.br">
-    <title lang="pt">Frances Mcdormand: Antiestrela</title>
-    <desc lang="pt">Frances McDormand desafia as normas de Hollywood ao rejeitar o arquétipo da femme fatale e abraçar a autenticidade. Alinhando-se com a pessoa comum e assumindo sua idade, ela redefiniu o estrelato em seus próprios termos.</desc>
-    <category lang="pt">FILMES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000686345_epg.jpg" />
-  </programme>
   <programme start="20261223125500 -0300" stop="20261223135000 -0300" channel="filmarts.br">
     <title lang="pt">The Graham Norton Show</title>
     <desc lang="pt">O comediante Graham Northon apresenta este programa com foco nas pessoas, tendências, histórias e aspectos da cultura das celebridades e no que mais lhe interessa, incluindo seu estilo único de comédia stand-up.</desc>
@@ -94635,14 +94630,6 @@
     <category lang="pt">CORTESIA</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001524748_epg.jpg" />
   </programme>
-  <programme start="20261223120300 -0300" stop="20261223124500 -0300" channel="foodnetwork.br">
-    <title lang="pt">Chopped - Doce Desafio</title>
-    <sub-title lang="pt">Cobertura, pra que te Quero.</sub-title>
-    <desc lang="pt">Quatro chefs lutam contra o relógio para criar sobremesas espetaculares com cobertura. Na segunda cesta, um doce japonês feito com ovo e um sorvetão entram na jogada.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110778_epg.jpg" />
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-  </programme>
   <programme start="20261223124500 -0300" stop="20261223130600 -0300" channel="foodnetwork.br">
     <title lang="pt">Em Busca do Taco Perfeito</title>
     <sub-title lang="pt">Austin</sub-title>
@@ -95658,13 +95645,6 @@
     <desc lang="pt">Quatro mulheres e um homem mostram suas perspectivas sobre as principais notícias do dia.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/67/28673724_985577a764c79247e21ccc289d54dd3f.jpg" />
     <episode-num system="xmltv_ns">0.260.</episode-num>
-  </programme>
-  <programme start="20261223123000 -0300" stop="20261223124500 -0300" channel="france24.br">
-    <title lang="pt">Esrpl Noticias</title>
-    <desc lang="pt">Notícias de última hora e notícias do mundo da France 24 em Negócios, Esportes, Cultura. Notícias em vídeo. Notícias dos EUA, Europa, Ásia-Pacífico, África, Oriente Médio, América.</desc>
-    <category lang="pt">NOTICIAS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000921582_epg.jpg" />
-    <episode-num system="xmltv_ns">81.356.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223125900 -0300" channel="france24.br">
     <title lang="pt">Corresponsales</title>
@@ -97627,6 +97607,13 @@
   <programme start="20261225143000 -0300" stop="20261225144500 -0300" channel="france24.br">
     <title lang="pt">Esrpl Noticias</title>
     <desc lang="pt">Notícias de última hora e notícias do mundo da France 24 em Negócios, Esportes, Cultura. Notícias em vídeo. Notícias dos EUA, Europa, Ásia-Pacífico, África, Oriente Médio, América.</desc>
+    <category lang="pt">NOTICIAS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000921582_epg.jpg" />
+    <episode-num system="xmltv_ns">83.358.</episode-num>
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225145900 -0300" channel="france24.br">
+    <title lang="pt">Francia En Foco</title>
+    <desc lang="pt">Um olhar aprofundado sobre a atualidade francesa, com nossas jornalistas de Paris: Erika Olavarría e Natalia Ruiz.</desc>
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000921582_epg.jpg" />
     <episode-num system="xmltv_ns">83.358.</episode-num>
@@ -100046,6 +100033,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072190_epg.jpg" />
     <episode-num system="xmltv_ns">82.358.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225152500 -0300" channel="globosp.br">
+    <title lang="pt">Roque Santeiro</title>
+    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <category lang="pt">CANAIS ABERTOS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000065072_epg.jpg" />
+    <episode-num system="xmltv_ns">83.358.</episode-num>
+  </programme>
   <programme start="20261223110000 -0300" stop="20261223130000 -0300" channel="globonews.br">
     <title lang="pt">Conexão GloboNews - Ao Vivo</title>
     <desc lang="pt">A notícia com um olhar único. Apresentado por Leilane Neubarth, no Rio de Janeiro; Camila Bomfim, em Brasília; e Rafael Colombo, em São Paulo.</desc>
@@ -100264,14 +100258,6 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000070314_epg.jpg" />
     <episode-num system="xmltv_ns">82.358.</episode-num>
-  </programme>
-  <programme start="20261223120300 -0300" stop="20261223125100 -0300" channel="globoplaynovelas.br">
-    <title lang="pt">Tropicaliente</title>
-    <sub-title lang="pt">Tropicaliente</sub-title>
-    <desc lang="pt">Gaspar está disposto a investigar o passado misterioso de François. Vítor busca Açucena na escola e Franchico vê de longe, frustrado. Vítor e Açucena acabam se beijando.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075602_epg.jpg" />
-    <episode-num system="xmltv_ns">81.356.</episode-num>
   </programme>
   <programme start="20261223125100 -0300" stop="20261223135600 -0300" channel="globoplaynovelas.br">
     <title lang="pt">Belíssima</title>
@@ -100760,6 +100746,14 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119550_epg.jpg" />
     <episode-num system="xmltv_ns">82.358.</episode-num>
+  </programme>
+  <programme start="20261225143900 -0300" stop="20261225152500 -0300" channel="globoplaynovelas.br">
+    <title lang="pt">O Profeta</title>
+    <sub-title lang="pt">O Profeta</sub-title>
+    <desc lang="pt">Sônia se decepciona com o profeta. Flávio e Teresa contam para as meninas sobre Zélia. Waldomiro ameaça Ruth. Baby começa o primeiro dia como professora.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000069197_epg.jpg" />
+    <episode-num system="xmltv_ns">83.358.</episode-num>
   </programme>
   <programme start="20261223123300 -0300" stop="20261223130500 -0300" channel="gloob.br">
     <title lang="pt">Sábado À Noite</title>
@@ -101946,22 +101940,6 @@
     <category lang="pt">INFANTIS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081960_epg.jpg" />
     <episode-num system="xmltv_ns">1.11.</episode-num>
-  </programme>
-  <programme start="20261223123200 -0300" stop="20261223124000 -0300" channel="gloobinho.br">
-    <title lang="pt">As Aventuras De Bob Zoom</title>
-    <sub-title lang="pt">Laboratório De Formiga</sub-title>
-    <desc lang="pt">Bob Zoom é uma formiguinha azul divertida e charmosa, que brinca e vive aventuras com sua turma.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090291_epg.jpg" />
-    <episode-num system="xmltv_ns">0.20.</episode-num>
-  </programme>
-  <programme start="20261223124000 -0300" stop="20261223125000 -0300" channel="gloobinho.br">
-    <title lang="pt">Alice &amp; Lewis</title>
-    <sub-title lang="pt">A Viagem Inesquecível - Parte 1</sub-title>
-    <desc lang="pt">Alice acaba de se mudar para um novo bairro, mas ela está nervosa por não conseguir fazer novos amigos. Mas quando ela acha uma pequena chave no sótão da nova casa, tudo muda.</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106097_epg.jpg" />
-    <episode-num system="xmltv_ns">0.50.</episode-num>
   </programme>
   <programme start="20261223125000 -0300" stop="20261223130000 -0300" channel="gloobinho.br">
     <title lang="pt">Alice &amp; Lewis</title>
@@ -105095,6 +105073,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113925_epg.jpg" />
     <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
+  <programme start="20261225145000 -0300" stop="20261225151000 -0300" channel="gloobinho.br">
+    <title lang="pt">Madagascar: Pequenos Selvagens</title>
+    <sub-title lang="pt">Encalhado</sub-title>
+    <desc lang="pt">Enquanto Gloria participa de um festival de surfe, Marty organiza uma limpeza na praia. Ao enfrentar um problema ambiental, descobre a força do trabalho coletivo.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000107300_epg.jpg" />
+    <episode-num system="xmltv_ns">24.21.</episode-num>
+  </programme>
   <programme start="20261223121900 -0300" stop="20261223130200 -0300" channel="gnt.br">
     <title lang="pt">No Fogo Com Bronze</title>
     <sub-title lang="pt">Na Brasa Com Os Vegetais</sub-title>
@@ -107152,14 +107138,6 @@
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000686346_epg.jpg" />
   </programme>
-  <programme start="20261223120200 -0300" stop="20261223124800 -0300" channel="hgtv.br">
-    <title lang="pt">Tendas Modernas</title>
-    <sub-title lang="pt">Um Yurt Na Floresta Tropical</sub-title>
-    <desc lang="pt">Jenny e Nathan correm contra o tempo e enfrentam a fúria dos elementos para concluir um yurt dentro do prazo.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000091964_epg.jpg" />
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
   <programme start="20261223124800 -0300" stop="20261223130900 -0300" channel="hgtv.br">
     <title lang="pt">Negócio Fechado com Jason Abrams</title>
     <sub-title lang="pt">Um Novo Lar em Nova Jersey</sub-title>
@@ -108349,13 +108327,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000098698_epg.jpg" />
     <episode-num system="xmltv_ns">5.75.</episode-num>
   </programme>
-  <programme start="20261223120800 -0300" stop="20261223125600 -0300" channel="history2.br">
-    <title lang="pt">Projetos Incríveis</title>
-    <sub-title lang="pt">Homem X Natureza</sub-title>
-    <desc lang="pt">Como sobreviver em condições extremas? Conheça as ferramentas que ajudam a enfrentar o frio, o fogo e a água.</desc>
+  <programme start="20261225144000 -0300" stop="20261225153000 -0300" channel="history.br">
+    <title lang="pt">O Segredo do Rancho Skinwalker</title>
+    <sub-title lang="pt">Luzes Apagadas</sub-title>
+    <desc lang="pt">Logo após encontrar diversas pistas estranhas na Mesa, a equipe do Rancho Skinwalker realiza um experimento complexo utilizando tecnologia laser. O fato, por fim, desencadeia um descobrimento muito inesperado.</desc>
     <category lang="pt">DOCUMENTARIOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086448_epg.jpg" />
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000098698_epg.jpg" />
+    <episode-num system="xmltv_ns">5.76.</episode-num>
   </programme>
   <programme start="20261223125600 -0300" stop="20261223135200 -0300" channel="history2.br">
     <title lang="pt">O Peregrino</title>
@@ -110667,6 +110645,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087098_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
+  <programme start="20261225144000 -0300" stop="20261225150000 -0300" channel="lbv.br">
+    <title lang="pt">Boa Vontade Notícias</title>
+    <desc lang="pt">Orientações de Utilidade Pública e os principais destaques do dia para ficar bem informado</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087095_epg.jpg" />
+    <episode-num system="xmltv_ns">83.358.</episode-num>
+  </programme>
   <programme start="20261223121000 -0300" stop="20261223134500 -0300" channel="lifetime.br">
     <title lang="pt">O Natal Real Dos Corgi</title>
     <desc lang="pt">Quando o Príncipe Edmond dá à sua mãe um cachorro Corgi, ele descobre que ela está considerando sua irmã como sua sucessora ao trono. Para convencê-la de que ele deveria ser o novo rei, ele recruta um famoso trei...</desc>
@@ -111137,12 +111122,6 @@
     <desc lang="pt">Fique ligado nas melhores dicas de filmes, séries, documentários, shows, esportes e muito mais! Aproveite com toda a família o melhor da TV e do Streaming na sua Claro tv+</desc>
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000603251_epg.jpg" />
-  </programme>
-  <programme start="20261223123500 -0300" stop="20261223123800 -0300" channel="lmc.br">
-    <title lang="pt">Destinos Imperdíveis - Drops : Porto de Galinhas</title>
-    <desc lang="pt">Os lugares mais fantásticos e imperdíveis do planeta.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/05/22055054_bfdb4a5a0cdcac0c6b2fff83eddf725f.jpg" />
-    <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
   <programme start="20261223123800 -0300" stop="20261223130100 -0300" channel="lmc.br">
     <title lang="pt">Trend Parade : São Paulo</title>
@@ -112683,14 +112662,6 @@
     <title lang="pt">Prime Home Decor</title>
     <desc lang="pt">Loja virtual ideal para os apaixonados por decoração em que você encontra móveis, artigos de decoração e utilidades domésticas.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/19/48/19484333_F7C64FA86159AF99.jpg" />
-  </programme>
-  <programme start="20261223123520 -0300" stop="20261223123857 -0300" channel="lmchd.br">
-    <title lang="pt">Destinos Imperdíveis</title>
-    <sub-title lang="pt">Caldas Novas</sub-title>
-    <desc lang="pt">Um giro contemplativo pelos lugares mais fantásticos e imperdíveis do planeta!</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113362_epg.jpg" />
-    <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
   <programme start="20261223123857 -0300" stop="20261223130127 -0300" channel="lmchd.br">
     <title lang="pt">Trend Parade</title>
@@ -114587,13 +114558,6 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001035395_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
-  </programme>
-  <programme start="20261223123000 -0300" stop="20261223124500 -0300" channel="markket.br">
-    <title lang="pt">Pra Carreiras</title>
-    <desc lang="pt">A faixa aborda conteúdos direcionados ao foco na carreira, independente do nicho. Como fazer um bom currículo, como se portar na entrevista, branding pessoal e muito autoconhecimento pessoal.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109977_epg.jpg" />
-    <episode-num system="xmltv_ns">0.356.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133000 -0300" channel="markket.br">
     <title lang="pt">Cobogós</title>
@@ -116539,6 +116503,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000076688_epg.jpg" />
     <episode-num system="xmltv_ns">9.10.</episode-num>
   </programme>
+  <programme start="20261225145300 -0300" stop="20261225151600 -0300" channel="modoviagem.br">
+    <title lang="pt">Destino Do Sabor</title>
+    <sub-title lang="pt">Pousada Rabo do Lagarto, Rancho do Peixe e Gelateria Miracolo</sub-title>
+    <desc lang="pt">Começamos no Espírito Santo, na Pousada Rabo do Lagarto; depois vamos á Praia do Preá, ao belo Rancho do Peixe, e por fim, vamos para São Paulo, na sofisticada Gelateria Miracolo.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118472_epg.jpg" />
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+  </programme>
   <programme start="20261223123500 -0300" stop="20261223132600 -0300" channel="multishow.br">
     <title lang="pt">Vai Que Cola</title>
     <desc lang="pt">O Metrô vai chegar ao Méier. E todo mundo vai ganhar alguma coisa com isso. Mas eles também podem perder... a Pensão da Dona Jô!  Jessica está trabalhando na pesquisa sobre o Metrô do Méier.</desc>
@@ -117158,14 +117130,6 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000051580_epg.jpg" />
     <episode-num system="xmltv_ns">0.45.</episode-num>
-  </programme>
-  <programme start="20261223123000 -0300" stop="20261223125000 -0300" channel="musicboxbrazil.br">
-    <title lang="pt">Terra Brasilis</title>
-    <sub-title lang="pt">Som No Sebo - Ginger And The Peppers</sub-title>
-    <desc lang="pt">Ginger and the Peppers</desc>
-    <category lang="pt">MUSICA</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082193_epg.jpg" />
-    <episode-num system="xmltv_ns">0.23.</episode-num>
   </programme>
   <programme start="20261223125000 -0300" stop="20261223131000 -0300" channel="musicboxbrazil.br">
     <title lang="pt">Terra Brasilis</title>
@@ -120029,6 +119993,18 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/18/39/18393368_66CE88A8ED52B1C5.jpg" />
     <episode-num system="xmltv_ns">2014.0.</episode-num>
   </programme>
+  <programme start="20261225144000 -0300" stop="20261225144500 -0300" channel="nhk.br">
+    <title lang="pt">World Weather</title>
+    <desc lang="pt">Weather information of the different areas around the world.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/11/85/11856302_5C0039FDD4CFDA82.jpg" />
+    <episode-num system="xmltv_ns">2005.0.</episode-num>
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="nhk.br">
+    <title lang="pt">Kid's Discovery</title>
+    <desc lang="pt">Education related to health, environment, language and expressions to nurture a child's creativity.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/11/85/11851374_41BC601974C92E06.jpg" />
+    <episode-num system="xmltv_ns">2008.0.</episode-num>
+  </programme>
   <programme start="20261223120000 -0300" stop="20261223150000 -0300" channel="nsports.br">
     <title lang="pt">Temporariamente fora do ar</title>
     <desc lang="pt">Temporariamente fora do ar.</desc>
@@ -120130,14 +120106,6 @@
     <desc lang="pt">Temporariamente fora do ar.</desc>
     <category lang="pt">ESPORTES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001094461_epg.jpg" />
-  </programme>
-  <programme start="20261223121300 -0300" stop="20261223124100 -0300" channel="off.br">
-    <title lang="pt">Ventos Do Mediterrâneo</title>
-    <sub-title lang="pt">Kite nas alturas - Tow Up!</sub-title>
-    <desc lang="pt">Os atletas fazem o Tow Up, a acrobacia mais arriscada da expedição. Suspensos por uma corda amarrada ao mastro do veleiro, eles saltam a 40 metros de altura e aterrissam no mar.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000108380_epg.jpg" />
-    <episode-num system="xmltv_ns">20.10.</episode-num>
   </programme>
   <programme start="20261223124100 -0300" stop="20261223131100 -0300" channel="off.br">
     <title lang="pt">De Volta Ao Paraíso</title>
@@ -120975,6 +120943,14 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000104615_epg.jpg" />
     <episode-num system="xmltv_ns">22.1.</episode-num>
+  </programme>
+  <programme start="20261225145600 -0300" stop="20261225152400 -0300" channel="off.br">
+    <title lang="pt">Caçadores De Marés</title>
+    <sub-title lang="pt">As pororocas na Amazônia</sub-title>
+    <desc lang="pt">Um encontro internacional de surfistas de foil na Pororoca. Ondas extremamente perfeitas e longas com performances incríveis pela primeira vez na história do surf na Amazônia.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118526_epg.jpg" />
+    <episode-num system="xmltv_ns">22.5.</episode-num>
   </programme>
   <programme start="20261223120000 -0300" stop="20261223150000 -0300" channel="paramount1.br">
     <title lang="pt">Libertadores e Sulamericana</title>
@@ -122456,12 +122432,6 @@
     <desc lang="pt">São 24 horas de programas que apresentam inovações e produtos diferenciados que trazem praticidade, economia e facilidade para sua vida. O espaço perfeito para quem gosta de novidades e valoriza oportunidades e ofertas especiais.</desc>
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000202629_epg.jpg" />
-  </programme>
-  <programme start="20261223122300 -0300" stop="20261223125400 -0300" channel="premiere.br">
-    <title lang="pt">Fluminense x Internacional - Campeonato Brasileiro : Fluminense x Internacional</title>
-    <desc lang="pt">Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/53/28536203_be82601544c3bb6f9fcb89bae2c8dd3b.jpg" />
-    <episode-num system="xmltv_ns">2025.0.</episode-num>
   </programme>
   <programme start="20261223125400 -0300" stop="20261223132200 -0300" channel="premiere.br">
     <title lang="pt">Santos x Palmeiras - Campeonato Brasileiro : Santos x Palmeiras</title>
@@ -125197,11 +125167,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083164_epg.jpg" />
     <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
-  <programme start="20261223123000 -0300" stop="20261223124500 -0300" channel="rai.br">
-    <title lang="pt">Tg1</title>
-    <desc lang="pt">Edizione del notiziario televisivo a cura della redazione giornalistica di Rai 1. Ogni giorno, le informazioni più importanti a livello nazionale e internazionale: cronaca, politica, cultura, società e sport.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/62/28629975_60b6ac99806d95acb540fbf1ff6c85b8.jpg" />
-  </programme>
   <programme start="20261223124500 -0300" stop="20261223131500 -0300" channel="rai.br">
     <title lang="pt">Cartoni animati</title>
     <desc lang="pt">Selezione di cartoni animati a cura della rete: spazio di programmazione dedicato ai più piccoli.</desc>
@@ -125505,11 +125470,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/85/28851238_e95608d9252dd5c98f796baa40946938.jpg" />
     <episode-num system="xmltv_ns">2019.0.</episode-num>
   </programme>
-  <programme start="20261223114500 -0300" stop="20261223124500 -0300" channel="raiinternational.br">
-    <title lang="pt">Paparazzi!</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">NOTICIAS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000598925_epg.jpg" />
+  <programme start="20261225144500 -0300" stop="20261225160000 -0300" channel="rai.br">
+    <title lang="pt">L'eredità</title>
+    <desc lang="pt">Sette concorrenti si sfidano in diverse prove a eliminazione, fino a raggiungere la fase finale del gioco, l'imperdibile Ghigliottina. Qui, per vincere, il campione deve indovinare una parola con l'aiuto di alcuni indizi.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/25/97/25976055_42f98f5ed44ce5f87b14fbbc4640a76e.jpg" />
+    <episode-num system="xmltv_ns">2001.0.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223130000 -0300" channel="raiinternational.br">
     <title lang="pt">TG1</title>
@@ -126531,6 +126496,12 @@
     <desc lang="pt">Programa focado em saúde, bem-estar, autoestima, estética e qualidade de vida, oferecendo dicas práticas com especialistas, como médicos e nutricionistas, em um formato dinâmico e interativo.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/37/23375757_0b5258906fafdc3729fb003e8b4c6d2c.jpg" />
     <episode-num system="xmltv_ns">2025.0.</episode-num>
+  </programme>
+  <programme start="20261225144000 -0300" stop="20261225152000 -0300" channel="rbtv.br">
+    <title lang="pt">Zorro</title>
+    <desc lang="pt">Don Diego de la Veja, um jovem rico formado em advocacia, não se conforma com os maus-tratos que o povo sofre e decide fazer justiça com as próprias mãos. Ele se torna um justiceiro mascarado, que usa seu chicote e sua espada para defender seu povo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/28/21282649_299DE9C285BA0D30.jpg" />
+    <episode-num system="xmltv_ns">1956.0.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223153000 -0300" channel="record.br">
     <title lang="pt">Balanço Geral - SP</title>
@@ -127736,6 +127707,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/37/23375757_0b5258906fafdc3729fb003e8b4c6d2c.jpg" />
     <episode-num system="xmltv_ns">2025.0.</episode-num>
   </programme>
+  <programme start="20261225144000 -0300" stop="20261225152000 -0300" channel="redebrasil.br">
+    <title lang="pt">Zorro</title>
+    <desc lang="pt">Don Diego de la Veja, um jovem rico formado em advocacia, não se conforma com os maus-tratos que o povo sofre e decide fazer justiça com as próprias mãos. Ele se torna um justiceiro mascarado, que usa seu chicote e sua espada para defender seu povo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/28/21282649_299DE9C285BA0D30.jpg" />
+    <episode-num system="xmltv_ns">1956.0.</episode-num>
+  </programme>
   <programme start="20261223113000 -0300" stop="20261223133000 -0300" channel="redegospel.br">
     <title lang="pt">Renascer</title>
     <desc lang="pt">Apóstolo Estevam Hernandes comanda o programa Renascer e traz assuntos da atualidade, ensinamentos bíblicos, interatividade, palavras de fé e testemunhos de pessoas abençoadas, além do melhor da música Gospel.</desc>
@@ -128094,16 +128071,6 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000960333_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
-  </programme>
-  <programme start="20261223123500 -0300" stop="20261223124500 -0300" channel="redeseculo21.br">
-    <title lang="pt">Pentecostes Hoje!</title>
-    <desc lang="pt">Uma experiência concreta com o Espírito Santo no dia a dia. Em sintonia com a "Campanha de Pentecostes", o programa une formação, espiritualidade e testemunhos, levando uma mensagem de fé, esperança e transformação.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/24/01/24015042_8b8b4720fccc5b3310ce69624241616b.jpg" />
-  </programme>
-  <programme start="20261223124500 -0300" stop="20261223125000 -0300" channel="redeseculo21.br">
-    <title lang="pt">Momento Servir Brasil</title>
-    <desc lang="pt">Um momento para conteúdos de fé, formação e espiritualidade para fortalecer a caminhada cristã.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/51/23515529_86938fac8f97741e919b121fa37ffe42.jpg" />
   </programme>
   <programme start="20261223125000 -0300" stop="20261223130000 -0300" channel="redeseculo21.br">
     <title lang="pt">Conselhos e Oração</title>
@@ -128754,6 +128721,12 @@
     <desc lang="pt">Momento de oração do terço de São José com os pedidos mais sinceros e urgentes do coração.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/24/33/24335496_fcf1d47042db6662db0d9fbc5bcbdf3d.jpg" />
     <episode-num system="xmltv_ns">2025.0.</episode-num>
+  </programme>
+  <programme start="20261225144000 -0300" stop="20261225151000 -0300" channel="redeseculo21.br">
+    <title lang="pt">Terço da Misericórdia</title>
+    <desc lang="pt">Junte-se à reza do Terço da Misericórdia com Maria do Rosário e envie seu pedido de oração.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/11/85/11851503_9F76A002FA355363.jpg" />
+    <episode-num system="xmltv_ns">2016.0.</episode-num>
   </programme>
   <programme start="20261223120000 -0300" stop="20261223130000 -0300" channel="redetv.br">
     <title lang="pt">Bola na Rede</title>
@@ -130726,13 +130699,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000103564_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
-  <programme start="20261223083000 -0300" stop="20261223124500 -0300" channel="sbt.br">
-    <title lang="pt">Primeiro Impacto</title>
-    <desc lang="pt">Um formato original da emissora americana Univision, o jornal abordará as principais pautas do Brasil e do mundo.</desc>
-    <category lang="pt">CANAIS ABERTOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000079304_epg.jpg" />
-    <episode-num system="xmltv_ns">87.356.</episode-num>
-  </programme>
   <programme start="20261223124500 -0300" stop="20261223134500 -0300" channel="sbt.br">
     <title lang="pt">Chaves</title>
     <desc lang="pt">Chaves é um garoto pobre e órfão que mora numa vila, onde também moram as mais variadas figuras que vivem se metendo em confusão!</desc>
@@ -131101,13 +131067,6 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001479222_epg.jpg" />
   </programme>
-  <programme start="20261223113000 -0300" stop="20261223124500 -0300" channel="sicinternacional.br">
-    <title lang="pt">Júlia</title>
-    <desc lang="pt">Talk show onde Júlia Pinheiro vai revelar histórias de vida extraordinárias que tocam, inspiram e prometem instalar-se na memória dos portugueses.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000089406_epg.jpg" />
-    <episode-num system="xmltv_ns">10.356.</episode-num>
-  </programme>
   <programme start="20261223124500 -0300" stop="20261223130000 -0300" channel="sicinternacional.br">
     <title lang="pt">Volante</title>
     <desc lang="pt">Magazine semanal com novidades do mundo automóvel com enfoque em informação centrada nos consumidores.</desc>
@@ -131382,6 +131341,12 @@
     <desc lang="pt">Passadeira Vermelha faz a análise de tudo o que de importante se passa no mundo dos famosos e analisa à lupa todas as suas ações. Os comentários não são consensuais e estão longe de serem pacíficos...</desc>
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597551_epg.jpg" />
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="sicinternacional.br">
+    <title lang="pt">Contas Poupança</title>
+    <desc lang="pt">Contas Poupança é uma rubrica do Jornal da Noite que, às quartas-feiras, propõe pequenas poupanças no orçamento mensal das famílias. O dinheiro ganha outro valor.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000758471_epg.jpg" />
   </programme>
   <programme start="20261223120000 -0300" stop="20261223135500 -0300" channel="sony.br">
     <title lang="pt">Sing 2</title>
@@ -133101,11 +133066,11 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118564_epg.jpg" />
     <episode-num system="xmltv_ns">83.358.</episode-num>
   </programme>
-  <programme start="20261223104700 -0300" stop="20261223124300 -0300" channel="sportynet.br">
-    <title lang="pt">VT - Athletic Bilbao x Real Bétis</title>
-    <desc lang="pt">Athletic Bilbao e Real Bétis - Ao Vivo jogam pela 17ª rodada do Primeiro Turno da Campeonato La Liga, no San Mamés, em Bilbau, Espanha.</desc>
+  <programme start="20261225145500 -0300" stop="20261225233000 -0300" channel="sportv3.br">
+    <title lang="pt">Programação sportv 3</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <category lang="pt">ESPORTES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001637355_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000254243_epg.jpg" />
   </programme>
   <programme start="20261223124300 -0300" stop="20261223143800 -0300" channel="sportynet.br">
     <title lang="pt">VT - Internazionale x Lazio</title>
@@ -133346,6 +133311,12 @@
     <category lang="pt">ESPORTES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119340_epg.jpg" />
     <episode-num system="xmltv_ns">83.358.</episode-num>
+  </programme>
+  <programme start="20261225143900 -0300" stop="20261225163500 -0300" channel="sportynet.br">
+    <title lang="pt">VT - Fiorentina x Bologna</title>
+    <desc lang="pt">Fiorentina e Bologna - Ao Vivo jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Artemio Franchi, em Florença, Itália.</desc>
+    <category lang="pt">ESPORTES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001637357_epg.jpg" />
   </programme>
   <programme start="20261223090000 -0300" stop="20261223130000 -0300" channel="sportynet1.br">
     <title lang="pt">Programação Esportiva</title>
@@ -134904,12 +134875,6 @@
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000035768_epg.jpg" />
   </programme>
-  <programme start="20261223102500 -0300" stop="20261223124000 -0300" channel="telecine.br">
-    <title lang="pt">Monstro</title>
-    <desc lang="pt">Mãe percebe que o filho está se comportando de maneira diferente e vai até a escola atrás de respostas. Três pontos de vista diferentes revelam a verdade sobre o menino.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/81/28816939_4554045cf9ad4890b906fc996f0938c1.jpg" />
-    <episode-num system="xmltv_ns">2022.0.</episode-num>
-  </programme>
   <programme start="20261223124000 -0300" stop="20261223142000 -0300" channel="telecine.br">
     <title lang="pt">Princesa por Acidente</title>
     <desc lang="pt">Ao ver o príncipe do reino ser transformado em uma criatura metade galinha metade gato, a pequena órfã Lia promete ajudá-lo a sair dessa em troca de um tesouro. Disfarçada de princesa, começa uma aventura em busca do antídoto mágico.</desc>
@@ -135766,11 +135731,11 @@
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000992956_epg.jpg" />
   </programme>
-  <programme start="20261223102500 -0300" stop="20261223124000 -0300" channel="telecinepremium.br">
-    <title lang="pt">Monster</title>
-    <desc lang="pt">Ao perceber que o filho está se comportando de maneira diferente, uma mãe vai até sua escola atrás de respostas. Três pontos de vista diferentes revelam a verdade sobre o menino.</desc>
+  <programme start="20261225145500 -0300" stop="20261225163500 -0300" channel="telecinepipoca.br">
+    <title lang="pt">O Legado do Apocalipse</title>
+    <desc lang="pt">Quando criaturas dimensionais ameaçam destruir tudo, um pai treina a filha escondida. Porém, com o caos se espalhando, eles descobrem que nenhum lugar é seguro.</desc>
     <category lang="pt">FILMES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001114293_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001607719_epg.jpg" />
   </programme>
   <programme start="20261223124000 -0300" stop="20261223142000 -0300" channel="telecinepremium.br">
     <title lang="pt">Princesa Por Acidente</title>
@@ -135939,12 +135904,6 @@
     <desc lang="pt">Durante o endurecimento da ditadura no Brasil, Rubens Paiva é levado por militares, deixando Eunice diante do desafio de recomeçar e construir um novo caminho para ela e seus filhos.</desc>
     <category lang="pt">FILMES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001391019_epg.jpg" />
-  </programme>
-  <programme start="20261223110000 -0300" stop="20261223124000 -0300" channel="telecinetouch.br">
-    <title lang="pt">Avenida Beira-Mar</title>
-    <desc lang="pt">Após a separação dos pais, Rebeca se muda com sua mãe para o bairro de Piratininga, em Niterói, e acaba conhecendo Mika, uma menina trans. Essa amizade traz um novo olhar sobre a vida para as duas.</desc>
-    <category lang="pt">FILMES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001280276_epg.jpg" />
   </programme>
   <programme start="20261223124000 -0300" stop="20261223141500 -0300" channel="telecinetouch.br">
     <title lang="pt">Tudo Por Um Feliz Natal</title>
@@ -137151,6 +137110,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/82/28828375_b8ab320afecc60e0d834b5126152cf28.jpg" />
     <episode-num system="xmltv_ns">10.2.</episode-num>
   </programme>
+  <programme start="20261225145500 -0300" stop="20261225154500 -0300" channel="teste9.br">
+    <title lang="pt">Largados e Pelados : Assombrados e Pelados</title>
+    <desc lang="pt">Trent e Sarah enfrentam um desafio de sobrevivência em uma assustadora selva no México, os moradores do lugar acreditam que a região seja assombrada por espíritos maias.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/82/28828363_36d62a71b1b6cc349debab53984e7175.jpg" />
+    <episode-num system="xmltv_ns">10.6.</episode-num>
+  </programme>
   <programme start="20261223110000 -0300" stop="20261223143000 -0300" channel="timesexclusivocnbc.br">
     <title lang="pt">Real Time - Ao Vivo</title>
     <desc lang="pt">A manhã de jornalismo de negócios mais completa do Brasil. O programa combina agilidade e rigor na apuração com quadros variados que abordam temas como medicina, esportes e comportamento, mantendo a credibilidade da CNBC.</desc>
@@ -137312,14 +137277,6 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115918_epg.jpg" />
     <episode-num system="xmltv_ns">0.358.</episode-num>
-  </programme>
-  <programme start="20261223115700 -0300" stop="20261223124100 -0300" channel="tlc.br">
-    <title lang="pt">4 Mulheres e 1 Marido</title>
-    <sub-title lang="pt">E Se a Gente Se Acertasse?</sub-title>
-    <desc lang="pt">Kody fica nervoso no 2º pedido de desculpas a Christine e David. Amigas de Janelle perguntam se ela voltaria com Kody. Ron conhece os amigos de Meri.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000064773_epg.jpg" />
-    <episode-num system="xmltv_ns">12.11.</episode-num>
   </programme>
   <programme start="20261223124100 -0300" stop="20261223132500 -0300" channel="tlc.br">
     <title lang="pt">Uma Mulher de Peso</title>
@@ -137953,13 +137910,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000100645_epg.jpg" />
     <episode-num system="xmltv_ns">4.5.</episode-num>
   </programme>
-  <programme start="20261223121900 -0300" stop="20261223124300 -0300" channel="tnt.br">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <sub-title lang="pt">Todo Mundo Odeia Carro</sub-title>
-    <desc lang="pt">Chris consegue sua carteira de motorista e Rochelle e Julius permitem que ele compre um carro. Quando o carro é roubado e destruído, Chris percebe que ter um automóvel é uma grande responsabilidade.</desc>
-    <category lang="pt">FILMES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000051563_epg.jpg" />
-    <episode-num system="xmltv_ns">3.17.</episode-num>
+  <programme start="20261225145100 -0300" stop="20261225153500 -0300" channel="tlc.br">
+    <title lang="pt">Amy e Tammy: Irmãs Contra o Peso</title>
+    <sub-title lang="pt">Endro com isso</sub-title>
+    <desc lang="pt">A família se prepara para suas primeiras férias na praia, e Tammy atinge alguns marcos importantes.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000100645_epg.jpg" />
+    <episode-num system="xmltv_ns">4.6.</episode-num>
   </programme>
   <programme start="20261223124300 -0300" stop="20261223130600 -0300" channel="tnt.br">
     <title lang="pt">Todo Mundo Odeia O Chris</title>
@@ -138885,14 +138842,6 @@
     <category lang="pt">SERIES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114907_epg.jpg" />
     <episode-num system="xmltv_ns">2.158.</episode-num>
-  </programme>
-  <programme start="20261223115900 -0300" stop="20261223124500 -0300" channel="tntseries.br">
-    <title lang="pt">Major Crimes</title>
-    <sub-title lang="pt">Zoo Story</sub-title>
-    <desc lang="pt">Durante uma investigação, a Polícia de Los Angeles enfrenta uma disputa entre o Departamento de Grandes Crimes e o Departamento de Operações Especiais.</desc>
-    <category lang="pt">FILMES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000070011_epg.jpg" />
-    <episode-num system="xmltv_ns">2.9.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133000 -0300" channel="tntseries.br">
     <title lang="pt">Major Crimes</title>
@@ -141124,12 +141073,6 @@
     <category lang="pt">MUSICA</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000844681_epg.jpg" />
   </programme>
-  <programme start="20261223123500 -0300" stop="20261223125000 -0300" channel="travelfood.br">
-    <title lang="pt">Acontece no Travel : Islândia</title>
-    <desc lang="pt">Patty Leone desembarca em Reykjavik na Islândia e aproveita para se aventurar.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/40/23409630_b40e4d158cdf624cac697c5d4724b720.jpg" />
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-  </programme>
   <programme start="20261223125000 -0300" stop="20261223135000 -0300" channel="travelfood.br">
     <title lang="pt">A Paris das Grandes Brasseries</title>
     <desc lang="pt">Brasseries icônicas de Paris, como Bouillon Chartier e Le Grand Colbert, têm fama pela culinária e arquitetura, mas investigação revela que algumas servem comida medíocre e sem alma, não correspondendo à expectativa dos consumidores.</desc>
@@ -141724,12 +141667,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/57/23572766_c7320142f0033ba770ab729561b2773b.jpg" />
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
-  <programme start="20261223123500 -0300" stop="20261223125000 -0300" channel="travelfoodanddrinks.br">
-    <title lang="pt">Acontece No Travel</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">VARIEDADES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110263_epg.jpg" />
-    <episode-num system="xmltv_ns">11.356.</episode-num>
+  <programme start="20261225144500 -0300" stop="20261225151500 -0300" channel="travelfood.br">
+    <title lang="pt">A Vida É o Lugar</title>
+    <desc lang="pt">Continuando a viagem por Teresópolis, Fabi Jung conhece a maior área de preservação da Mata Atlântica na cidade. Fabi visita duas atrações gastronômicas de Terê, ótimas pedidas para um café da tarde e uma pizza tradicional à noite.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/67/28679896_9e5e2604cc82d8d35b64cd6a609712ef.jpg" />
+    <episode-num system="xmltv_ns">0.11.</episode-num>
   </programme>
   <programme start="20261223125000 -0300" stop="20261223135000 -0300" channel="travelfoodanddrinks.br">
     <title lang="pt">TFDOC</title>
@@ -142449,6 +142391,13 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117005_epg.jpg" />
     <episode-num system="xmltv_ns">12.358.</episode-num>
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225151500 -0300" channel="travelfoodanddrinks.br">
+    <title lang="pt">A Vida e o Lugar</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001355708_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="travelbox.br">
     <title lang="pt">Tá Estressado? Vai Viajar!</title>
@@ -143559,6 +143508,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116153_epg.jpg" />
     <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="travelbox.br">
+    <title lang="pt">Acontece No Travel</title>
+    <sub-title lang="pt">Acontece No Travel Com Cris Pelo Mundo - Maior Navio Do Mundo</sub-title>
+    <desc lang="pt">Acontece no Travel, a Cris e sua família embarcam na maior aventura de suas vidas. Eles vão te levar para desbravar os segredos, o luxo e a imensidão do maior navio do mundo!</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110263_epg.jpg" />
+    <episode-num system="xmltv_ns">0.33.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="travelboxbrazil.br">
     <title lang="pt">Tá Estressado? Vai Viajar! : Japão</title>
     <desc lang="pt">No Japão, tecnologia e conservadorismo convivem lado a lado. Com uma lutadora de sumô e Yuki Chizui, única mulher que comandou um restaurante de sushi no país, entende-se o peso das tradições e o convívio com o mercado do sexo.</desc>
@@ -144439,6 +144396,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/22/84/22840080_c5667ff1d4b433f8da4539d426c55e91.jpg" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="travelboxbrazil.br">
+    <title lang="pt">Acontece no Travel</title>
+    <desc lang="pt">O programa mostra tudo o que acontece pelo mundo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/40/23409630_b40e4d158cdf624cac697c5d4724b720.jpg" />
+    <episode-num system="xmltv_ns">2021.0.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="tripbrasilchannel.br">
     <title lang="pt">Eu Mega Recomendo</title>
     <sub-title lang="pt">Laos</sub-title>
@@ -145185,13 +145148,6 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000816691_epg.jpg" />
     <episode-num system="xmltv_ns">1.4.</episode-num>
-  </programme>
-  <programme start="20261223120000 -0300" stop="20261223124500 -0300" channel="tvaparecida.br">
-    <title lang="pt">Missa de Aparecida - Santuário Nacional</title>
-    <desc lang="pt">Missa de Aparecida, ao vivo, direto do Santuário Nacional de Aparecida.</desc>
-    <category lang="pt">CANAIS ABERTOS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000070725_epg.jpg" />
-    <episode-num system="xmltv_ns">11.356.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133000 -0300" channel="tvaparecida.br">
     <title lang="pt">TJ Aparecida</title>
@@ -147073,6 +147029,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/10/23108944_63846b0d2aee52acebf53aa9946e8bcd.jpg" />
     <episode-num system="xmltv_ns">2005.0.</episode-num>
   </programme>
+  <programme start="20261225145000 -0300" stop="20261225150000 -0300" channel="tvevangelizar.br">
+    <title lang="pt">YOUCAT ANDO</title>
+    <desc lang="pt">Programa de estudo do YOUCAT, o catecismo da Igreja Católica para jovens e adolescentes. Episódios abordam os conteúdos da fé em formato de perguntas e respostas de fácil entendimento.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/25/82/25823081_f2fffe7321b0f1d9f51b1e4c1d314956.jpg" />
+    <episode-num system="xmltv_ns">2025.0.</episode-num>
+  </programme>
   <programme start="20261223090000 -0300" stop="20261223130000 -0300" channel="tvjustica.br">
     <title lang="pt">Programação TV Justiça</title>
     <desc lang="pt">Confira a programação da TV Justiça.</desc>
@@ -148656,30 +148618,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000093177_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
-  <programme start="20261223123000 -0300" stop="20261223124000 -0300" channel="tvratimbum.br">
-    <title lang="pt">Nilba e os Desastronautas</title>
-    <sub-title lang="pt">Pokemolins</sub-title>
-    <desc lang="pt">O capitão Nilba caiu na Lua Ervilha. Para voltar à Terra, a tripulação da nave S.S. Genivald terá que confiar nas inadequadas estratégias de Nilba, que tentará superar os perigos sem mostrar que ele não ...</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000063314_epg.jpg" />
-    <episode-num system="xmltv_ns">2.6.</episode-num>
-  </programme>
-  <programme start="20261223124000 -0300" stop="20261223124500 -0300" channel="tvratimbum.br">
-    <title lang="pt">Paramigos Imparáveis</title>
-    <sub-title lang="pt">Fã número um</sub-title>
-    <desc lang="pt">Uma misteriosa cantora de K-pop leva Narciso e Turi, os Paramigos Imparáveis, a Seul, na Coreia do Sul. Será que, desta vez, Narciso vai brilhar?</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117559_epg.jpg" />
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-  </programme>
-  <programme start="20261223124500 -0300" stop="20261223125000 -0300" channel="tvratimbum.br">
-    <title lang="pt">O Mago Das Formas</title>
-    <sub-title lang="pt">A Forma Da Música</sub-title>
-    <desc lang="pt">O mago desenha um violão, uma bateria e um saxofone com formas geométricas em uma loja de instrumentos musicais, terminando com o triângulo</desc>
-    <category lang="pt">INFANTIS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115400_epg.jpg" />
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-  </programme>
   <programme start="20261223125000 -0300" stop="20261223130000 -0300" channel="tvratimbum.br">
     <title lang="pt">Esquadrão do Mar Azul</title>
     <sub-title lang="pt">O brilho do mar!</sub-title>
@@ -150191,6 +150129,21 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073138_epg.jpg" />
     <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
+  <programme start="20261225144000 -0300" stop="20261225144500 -0300" channel="tvratimbum.br">
+    <title lang="pt">Como Cuidar do Seu Melhor Amigo</title>
+    <sub-title lang="pt">Hamster</sub-title>
+    <desc lang="pt">Aqui você aprenderá dicas para cuidar corretamente do seu bichinho de estimação. Antes mesmo de adotar, é preciso saber o que cada animalzinho necessita. As dúvidas serão respondidas pelo biólogo Guilherme D...</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081496_epg.jpg" />
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="tvratimbum.br">
+    <title lang="pt">Yoga Com Histórias</title>
+    <desc lang="pt">O Yoga Com Histórias é a metodologia que se conecta com as crianças através das histórias para passar ensinamentos do Yoga.</desc>
+    <category lang="pt">INFANTIS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082026_epg.jpg" />
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+  </programme>
   <programme start="20261223112600 -0300" stop="20261223133000 -0300" channel="tvsenado.br">
     <title lang="pt">Comissão: CCT</title>
     <desc lang="pt">Comissão de Ciência e Tecnologia debate programa nacional de drones.</desc>
@@ -150652,12 +150605,6 @@
     <category lang="pt">VARIEDADES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596674_epg.jpg" />
     <episode-num system="xmltv_ns">13.358.</episode-num>
-  </programme>
-  <programme start="20261223121500 -0300" stop="20261223124500 -0300" channel="tv5monde.br">
-    <title lang="pt">La Cuisine Des Mousquetaires</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <category lang="pt">NOTICIAS</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000598702_epg.jpg" />
   </programme>
   <programme start="20261223124500 -0300" stop="20261223133700 -0300" channel="tv5monde.br">
     <title lang="pt">Tout Le Monde Veut Prendre Sa Place</title>
@@ -151428,6 +151375,12 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/20/39/20397203_774F96AE4960C7AD.jpg" />
     <episode-num system="xmltv_ns">2013.0.</episode-num>
   </programme>
+  <programme start="20261225145000 -0300" stop="20261225154500 -0300" channel="tve.br">
+    <title lang="pt">Saber y ganar</title>
+    <desc lang="pt">Concurso que pone a prueba los conocimientos y agilidad mental a través de un auténtico bombardeo de preguntas de ámbito general. Tres concursantes compiten en cada programa para continuar en el siguiente y ganar más dinero.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/11/77/11775491_D65962DDB9084D24.jpg" />
+    <episode-num system="xmltv_ns">1996.0.</episode-num>
+  </programme>
   <programme start="20261223115000 -0300" stop="20261223140000 -0300" channel="tveinternational.br">
     <title lang="pt">Directo Al Grano</title>
     <desc lang="pt">Revista de atualidades sociais e políticas com seções de humor e verificação de notícias falsas.</desc>
@@ -151789,6 +151742,13 @@
     <category lang="pt">NOTICIAS</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597531_epg.jpg" />
     <episode-num system="xmltv_ns">12.358.</episode-num>
+  </programme>
+  <programme start="20261225145000 -0300" stop="20261225154000 -0300" channel="tveinternational.br">
+    <title lang="pt">Saber y Ganar</title>
+    <desc lang="pt">Concorrentes enfrentam testes de conhecimento cultural e agilidade mental, mas também precisam superar obstáculos lançados por seus colegas e rivais do grupo.</desc>
+    <category lang="pt">NOTICIAS</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000085454_epg.jpg" />
+    <episode-num system="xmltv_ns">13.358.</episode-num>
   </programme>
   <programme start="20261223122500 -0300" stop="20261223131000 -0300" channel="universalpremiere.br">
     <title lang="pt">Nuances</title>
@@ -152421,6 +152381,14 @@
     <category lang="pt">SERIES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000066709_epg.jpg" />
     <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261225145000 -0300" stop="20261225153500 -0300" channel="universalpremiere.br">
+    <title lang="pt">House</title>
+    <sub-title lang="pt">Desintoxicação</sub-title>
+    <desc lang="pt">Dr. House e sua equipe tentam controlar a hemorragia de um jovem acidentado e salvar sua vida. Enquanto isso, Dr. House também tenta se livrar do vício em analgésicos.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000066709_epg.jpg" />
+    <episode-num system="xmltv_ns">0.10.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223131500 -0300" channel="universalreality.br">
     <title lang="pt">Below Deck - Vida a Bordo</title>
@@ -153532,6 +153500,14 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000068644_epg.jpg" />
     <episode-num system="xmltv_ns">0.21.</episode-num>
   </programme>
+  <programme start="20261225145000 -0300" stop="20261225154000 -0300" channel="universaltv.br">
+    <title lang="pt">Chicago Fire</title>
+    <sub-title lang="pt">Deixe-A Partir</sub-title>
+    <desc lang="pt">Casey é forçado a se juntar ao time da Unidade de Inteligência comandado por Voight. Mills e Dawson enfrentam alguns desafios pessoais.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000068644_epg.jpg" />
+    <episode-num system="xmltv_ns">0.22.</episode-num>
+  </programme>
   <programme start="20261223123000 -0300" stop="20261223133000 -0300" channel="uol.br">
     <title lang="pt">UOL News Esporte</title>
     <desc lang="pt">Os principais fatos do esporte com a participação de colunistas, repórteres e convidados especiais, provocando a interação com o público e o debate.</desc>
@@ -154324,11 +154300,13 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000064047_epg.jpg" />
     <episode-num system="xmltv_ns">6.20.</episode-num>
   </programme>
-  <programme start="20261223122100 -0300" stop="20261223124300 -0300" channel="warner.br">
-    <title lang="pt">The Big Bang Theory : The Gorilla Dissolution</title>
-    <desc lang="pt">Um dia terrível no trabalho instiga Penny a avaliar suas escolhas, incluindo seu relacionamento com Leonard. Enquanto isso, Howard e Bernadette se esforçam para cuidar da Sra. Wolowitz.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/81/28817475_06b0b63250edcab49c2b46f87ce61b0f.jpg" />
-    <episode-num system="xmltv_ns">6.22.</episode-num>
+  <programme start="20261225145000 -0300" stop="20261225154000 -0300" channel="usa.br">
+    <title lang="pt">Blue Bloods</title>
+    <sub-title lang="pt">A Estreita Linha Azul</sub-title>
+    <desc lang="pt">Danny se torna um alvo quando ele intercepta um carregamento milionário que estava indo para um cartel de drogas. Jamie trabalha para rastreiar um serial killer que ataca idosos.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000064047_epg.jpg" />
+    <episode-num system="xmltv_ns">6.21.</episode-num>
   </programme>
   <programme start="20261223124300 -0300" stop="20261223130500 -0300" channel="warner.br">
     <title lang="pt">The Big Bang Theory : The Status Quo Combustion</title>
@@ -154924,13 +154902,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/82/28828165_e0a895b366406bc1c7e88fb7ec50ab72.jpg" />
     <episode-num system="xmltv_ns">0.19.</episode-num>
   </programme>
-  <programme start="20261223123400 -0300" stop="20261223125500 -0300" channel="warnerchannel.br">
-    <title lang="pt">The Big Bang Theory</title>
-    <sub-title lang="pt">The Gorilla Dissolution</sub-title>
-    <desc lang="pt">Um dia ruim faz Penny reavaliar suas escolhas de vida  incluindo Leonard. Enquanto isso, Howard e Bernadette sofrem para tomar conta da Sra. Wolowitz, ao mesmo tempo em que Raj recebe conselho de relacionamento de Sheldon.</desc>
-    <category lang="pt">SERIES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000050020_epg.jpg" />
-    <episode-num system="xmltv_ns">6.22.</episode-num>
+  <programme start="20261225143800 -0300" stop="20261225150100 -0300" channel="warner.br">
+    <title lang="pt">Two and a Half Men : Woo-Hoo, A Hernia-Exam!</title>
+    <desc lang="pt">Charlie evita os conselhos médicos de Alan, para poder visitar uma médica atraente, depois que ele machucou suas costas durante um momento íntimo.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/82/23827316_4455e0a48a91b45881c146cebeb4d4c4.jpg" />
+    <episode-num system="xmltv_ns">1.16.</episode-num>
   </programme>
   <programme start="20261223125500 -0300" stop="20261223131700 -0300" channel="warnerchannel.br">
     <title lang="pt">The Big Bang Theory</title>
@@ -155667,6 +155643,14 @@
     <category lang="pt">SERIES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000065595_epg.jpg" />
     <episode-num system="xmltv_ns">0.19.</episode-num>
+  </programme>
+  <programme start="20261225143800 -0300" stop="20261225150100 -0300" channel="warnerchannel.br">
+    <title lang="pt">Two and a Half Men</title>
+    <sub-title lang="pt">Woo-Hoo, a Hernia-Exam!</sub-title>
+    <desc lang="pt">Charlie machuca as costas depois de ficar com uma mulher, porém recusa a ajuda de Alan, mesmo ele sendo um especialista nessa área.</desc>
+    <category lang="pt">SERIES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000052234_epg.jpg" />
+    <episode-num system="xmltv_ns">1.16.</episode-num>
   </programme>
   <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="woohoo.br">
     <title lang="pt">Rota do Jogo</title>
@@ -156787,11 +156771,12 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000598315_epg.jpg" />
     <episode-num system="xmltv_ns">4.17.</episode-num>
   </programme>
-  <programme start="20261223123000 -0300" stop="20261223124500 -0300" channel="woohoosurf.br">
-    <title lang="pt">Luara e o Mar</title>
-    <desc lang="pt">A rotina, as viagens e competições da surfista da nova geração Luara Mandelli. Nascida em Matinhos, no Paraná, ela é uma das promessas do surfe brasileiro.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/18/03/18039921_1F8D6F1132D2EBE2.jpg" />
-    <episode-num system="xmltv_ns">2023.0.</episode-num>
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="woohoo.br">
+    <title lang="pt">Check Point</title>
+    <desc lang="pt">Check Point é para quem quer ficar por dentro das últimas novidades do mundo dos games e eSports. Com uma abordagem dinâmica e informativa, traz atualizações sobre lançamentos, campeonatos, eventos e tudo o que est...</desc>
+    <category lang="pt">VARIEDADES</category>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116543_epg.jpg" />
+    <episode-num system="xmltv_ns">1.34.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223130000 -0300" channel="woohoosurf.br">
     <title lang="pt">Kaunala North Shore</title>
@@ -159321,11 +159306,11 @@
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/40/23403915_2edabfad915725aec93ca8aa87da5520.jpg" />
     <episode-num system="xmltv_ns">2025.0.</episode-num>
   </programme>
-  <programme start="20261223110000 -0300" stop="20261223124500 -0300" channel="xsports.br">
-    <title lang="pt">VT - Bayern De Munique x Werder Bremen</title>
-    <desc lang="pt">Bayern De Munique e Werder Bremen jogam pela 14ª rodada do Primeiro Turno da Campeonato Bundesliga, na Allianz Arena, em Munique, Alemanha.</desc>
-    <category lang="pt">ESPORTES</category>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636500_epg.jpg" />
+  <programme start="20261225144500 -0300" stop="20261225150000 -0300" channel="woohoosurf.br">
+    <title lang="pt">Caminhos da Sol</title>
+    <desc lang="pt">A atleta cearense Sol Tostes, campeã brasileira sub-18 de longboard, conhece paisagens incríveis em suas viagens. Uma experiência enriquecedora e de muitas descobertas, explorando novas culturas e paisagens, recheada de muito surfe e natureza.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/40/21401450_7F4DEB4FFE8E249B.jpg" />
+    <episode-num system="xmltv_ns">2023.0.</episode-num>
   </programme>
   <programme start="20261223124500 -0300" stop="20261223153000 -0300" channel="xsports.br">
     <title lang="pt">Al Nassr x Al Ahli - Ao Vivo</title>
@@ -159514,48 +159499,6 @@
     <desc lang="pt">Sinopse não disponível.</desc>
     <category lang="pt">ESPORTES</category>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001595307_epg.jpg" />
-  </programme>
-  <programme start="20261223123000 -0300" stop="20261223123800 -0300" channel="yupi.br">
-    <title lang="pt">Sapo Brothers : EspaçoSapos - Nova Tropa</title>
-    <desc lang="pt">Os Sapos Brothers precisam treinar para fazer parte de uma nova tropa de pilotos espaciais.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/92/23920523_abed8b0ee65918316c7f5714bf258eff.jpg" />
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-  </programme>
-  <programme start="20261223123800 -0300" stop="20261223123900 -0300" channel="yupi.br">
-    <title lang="pt">Uni, Duni, TV! : Uni, Duni, TV!</title>
-    <desc lang="pt">Músicas, desafios, conteúdo educativo e muitas historinhas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/52/23529466_88c87a204a3e560fffa12945a96534ca.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261223123900 -0300" stop="20261223124200 -0300" channel="yupi.br">
-    <title lang="pt">Na Terra do Papai Noel : A Árvore de Natal</title>
-    <desc lang="pt">Na Terra do Papai Noel vive o bom velhinho, que aguarda ansiosamente a chegada do Natal para viajar pelo mundo visitando e presenteando as crianças.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/68/28682687_4bf219f1f091dfedb193e2e680d7b0ad.jpg" />
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261223124200 -0300" stop="20261223124500 -0300" channel="yupi.br">
-    <title lang="pt">Na Terra do Papai Noel : A Fábrica de Brinquedos</title>
-    <desc lang="pt">Na Terra do Papai Noel existe uma grande fábrica onde são produzidos os brinquedos e presentes que as crianças vão ganhar na noite de Natal.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/28/68/28682692_62a0282b9411a1123f73c28a42eed93b.jpg" />
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261223124500 -0300" stop="20261223124600 -0300" channel="yupi.br">
-    <title lang="pt">Uni, Duni, TV! : Uni, Duni, TV!</title>
-    <desc lang="pt">Músicas, desafios, conteúdo educativo e muitas historinhas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/52/23529466_88c87a204a3e560fffa12945a96534ca.jpg" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261223124600 -0300" stop="20261223125100 -0300" channel="yupi.br">
-    <title lang="pt">O Mago das Formas : Formas Históricas</title>
-    <desc lang="pt">No museu, o Mago desenha um dinossauro, um castelo e um rei com formas, ensinando sobre o passado.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/40/21401864_B44015D9DD9EE74D.jpg" />
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-  </programme>
-  <programme start="20261223125100 -0300" stop="20261223125600 -0300" channel="yupi.br">
-    <title lang="pt">O Mago das Formas : O Quarto de Brinquedos</title>
-    <desc lang="pt">No quarto de brinquedos, o Mago desenha um palhaço, um ursinho e uma boneca com formas geométricas.</desc>
-    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/21/40/21401848_0B2D70C046D3B172.jpg" />
-    <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
   <programme start="20261223125600 -0300" stop="20261223125800 -0300" channel="yupi.br">
     <title lang="pt">Uni, Duni, TV! : Uni, Duni, TV!</title>
@@ -163521,5 +163464,17 @@
     <desc lang="pt">Yuko desaparece misteriosamente. Boris e Rufus suspeitam de Leopoldo e contratam Pombo, um detetive particular, para resolver o enigma. Em vez de solucionar o problema, Pombo torna as coisas ainda mais complicadas.</desc>
     <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23916207_183e8189994f1f4c8176c7b6b9650282.jpg" />
     <episode-num system="xmltv_ns">0.15.</episode-num>
+  </programme>
+  <programme start="20261225144800 -0300" stop="20261225144900 -0300" channel="yupi.br">
+    <title lang="pt">Kids Alegria</title>
+    <desc lang="pt">Programa infantil com histórias simples sobre rotina, natureza e sentimentos para as crianças.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/23/91/23915910_7de9dca450e44571e5f8a37657717bcc.jpg" />
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261225144900 -0300" stop="20261225150000 -0300" channel="yupi.br">
+    <title lang="pt">Brichos : A Boa Forma</title>
+    <desc lang="pt">Paca ganha o concurso de miss no colégio e revela que o seu segredo é não comer, o que deixa as gordinhas desesperadas. Ao longo do tempo, o costume de desmaiar se torna comum.</desc>
+    <icon src="http://media.gvp.telefonica.com/storageArea0/IMAGES/00/24/37/24379045_c9aa6bb841633b567b6144d4d570e042.jpg" />
+    <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
 </tv>
