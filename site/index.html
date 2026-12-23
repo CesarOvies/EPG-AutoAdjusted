@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>EPG Brasil XMLTV Grátis (Auto-Ajustado M3U) | EPG-AutoAdjusted</title>
+  <meta name="description" content="Guia Eletrônico de Programação (EPG) gratuito em XMLTV (.gz e .xml) para canais brasileiros, atualizado automaticamente a cada 12h e retrocompatível com qualquer lista M3U (TiviMate, IPTV Smarters, Kodi, Jellyfin).">
+  <meta name="keywords" content="EPG Brasil, XMLTV Brasil, EPG grátis, EPG IPTV Brasil, guia de programação TV Brasil, epg.gz, epg.xml, TiviMate EPG Brasil, IPTV Smarters EPG, Kodi XMLTV, Jellyfin EPG, Claro TV, Vivo Play, M3U auto-ajustado">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="Cesar Ovies">
+  <link rel="canonical" href="https://cesarovies.github.io/epg/">
+  <link rel="alternate" type="application/xml" title="EPG Brasil XMLTV" href="https://cesarovies.github.io/epg/epg.xml">
+  <link rel="alternate" type="text/plain" title="Contexto estruturado para IAs (llms.txt)" href="https://cesarovies.github.io/epg/llms.txt">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Crect x='5' y='8' width='22' height='16' rx='3' fill='none' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Cpath d='M10 13h12M10 17h7' stroke='%2310b981' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M11 26h10' stroke='%2338bdf8' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="EPG-AutoAdjusted">
+  <meta property="og:title" content="EPG Brasil XMLTV Grátis (Auto-Ajustado M3U) | EPG-AutoAdjusted">
+  <meta property="og:description" content="Links diretos (.gz e .xml) do Guia Eletrônico de Programação para canais brasileiros. Atualizado a cada 12h e compatível com qualquer lista M3U sem edição manual.">
+  <meta property="og:url" content="https://cesarovies.github.io/epg/">
+  <meta property="og:image" content="https://cesarovies.github.io/epg/stats.svg">
+  <meta property="og:image:alt" content="Painel de status do EPG-AutoAdjusted com taxa de sucesso das execuções, canais ativos e programas na grade">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EPG Brasil XMLTV Grátis (Auto-Ajustado M3U) | EPG-AutoAdjusted">
+  <meta name="twitter:description" content="Links diretos (.gz e .xml) do Guia Eletrônico de Programação para canais brasileiros. Atualizado a cada 12h e compatível com qualquer lista M3U.">
+  <meta name="twitter:image" content="https://cesarovies.github.io/epg/stats.svg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://cesarovies.github.io/epg/#website",
+        "name": "EPG-AutoAdjusted",
+        "alternateName": ["EPG Brasil XMLTV", "EPG Brasil Grátis"],
+        "url": "https://cesarovies.github.io/epg/",
+        "inLanguage": "pt-BR",
+        "description": "Guia Eletrônico de Programação (EPG) gratuito em formato XMLTV para canais brasileiros, atualizado a cada 12 horas e automaticamente retrocompatível com listas M3U."
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://cesarovies.github.io/epg/#dataset",
+        "name": "EPG Brasil XMLTV (EPG-AutoAdjusted)",
+        "alternateName": ["EPG Brasil Grátis", "XMLTV Brasil Auto-Ajustado"],
+        "description": "Conjunto de dados públicos de grade de programação (horários, títulos e sinopses) de canais abertos e fechados do Brasil em formato XMLTV, com expansão automática de nomes (SD, HD, FHD, 4K, UHD, H265 e afiliadas regionais) para compatibilidade direta com listas M3U.",
+        "url": "https://cesarovies.github.io/epg/",
+        "inLanguage": "pt-BR",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Brazil"
+        },
+        "temporalCoverage": "P2D",
+        "keywords": [
+          "EPG Brasil",
+          "XMLTV",
+          "IPTV",
+          "M3U",
+          "guia de programação",
+          "TiviMate",
+          "IPTV Smarters",
+          "Kodi",
+          "Jellyfin",
+          "Claro TV",
+          "Vivo Play"
+        ],
+        "creator": {
+          "@type": "Person",
+          "name": "Cesar Ovies",
+          "url": "https://github.com/CesarOvies"
+        },
+        "sameAs": ["https://github.com/CesarOvies/epg"],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "XMLTV Compactado (.gz)",
+            "encodingFormat": "application/gzip",
+            "contentUrl": "https://cesarovies.github.io/epg/epg.gz"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "XMLTV Descomprimido (.xml)",
+            "encodingFormat": "application/xml",
+            "contentUrl": "https://cesarovies.github.io/epg/epg.xml"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://cesarovies.github.io/epg/#software",
+        "name": "EPG-AutoAdjusted",
+        "codeRepository": "https://github.com/CesarOvies/epg",
+        "programmingLanguage": "C#",
+        "runtimePlatform": ".NET 10",
+        "license": "https://opensource.org/licenses/MIT",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Gerador autônomo de EPG em XMLTV para canais brasileiros sem dependências NuGet externas, executado via GitHub Actions a cada 12 horas."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://cesarovies.github.io/epg/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual link devo usar no meu player IPTV?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use o link compactado https://cesarovies.github.io/epg/epg.gz (recomendado, cerca de 10x mais leve e rápido). Use https://cesarovies.github.io/epg/epg.xml apenas em players antigos sem suporte a GZip."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso editar minha lista M3U para os canais funcionarem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O gerador normaliza sufixos de resolução e codec (SD, HD, FHD, 4K, UHD, H265, FHD¹, HD²), variações com ou sem acento, abreviações e afiliadas regionais, injetando múltiplas tags display-name por canal dentro do XMLTV."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Com que frequência a grade é atualizada e de onde vêm os dados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A grade é atualizada automaticamente a cada 12 horas via GitHub Actions com janela de 2 dias no fuso horário de Brasília (-0300). Os dados públicos são coletados em cascata da Claro TV+ (fonte primária) e Vivo Play (fallback e complemento), protegidos por uma trava de segurança (Safety Gate) que exige no mínimo 10 canais e 100 programas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Este projeto fornece canais ao vivo ou listas M3U?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O projeto não fornece, hospeda, transmite nem distribui fluxos de vídeo, áudio, sinais de TV ou listas M3U/M3U8. Ele agrega exclusivamente metadados públicos de grade de programação (horários, títulos e sinopses)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    @layer reset, base, components, utilities;
+
+    :root {
+      color-scheme: light dark;
+
+      --color-bg-light: #f8fafc;
+      --color-bg-dark: #0f172a;
+      --color-surface-light: #ffffff;
+      --color-surface-dark: #1e293b;
+      --color-surface-subtle-light: #f1f5f9;
+      --color-surface-subtle-dark: #0b1220;
+      --color-text-light: #0f172a;
+      --color-text-dark: #f8fafc;
+      --color-muted-light: #475569;
+      --color-muted-dark: #cbd5e1;
+      --color-border-light: #cbd5e1;
+      --color-border-dark: #334155;
+      --color-border-strong-light: #64748b;
+      --color-border-strong-dark: #64748b;
+      --color-accent-light: #0369a1;
+      --color-accent-dark: #38bdf8;
+      --color-accent-hover-light: #075985;
+      --color-accent-hover-dark: #7dd3fc;
+      --color-accent-contrast-light: #ffffff;
+      --color-accent-contrast-dark: #0c1f2e;
+      --color-accent-bg-light: #e0f2fe;
+      --color-accent-bg-dark: #0c4a6e;
+      --color-accent-fg-light: #075985;
+      --color-accent-fg-dark: #e0f2fe;
+      --color-success-light: #047857;
+      --color-success-dark: #34d399;
+      --color-success-bg-light: #d1fae5;
+      --color-success-bg-dark: #064e3b;
+      --color-success-fg-light: #065f46;
+      --color-success-fg-dark: #d1fae5;
+      --color-error-light: #b91c1c;
+      --color-error-dark: #fca5a5;
+      --color-error-bg-light: #fee2e2;
+      --color-error-bg-dark: #7f1d1d;
+      --color-error-fg-light: #991b1b;
+      --color-error-fg-dark: #fee2e2;
+      --color-tip-bg-light: #0f172a;
+      --color-tip-bg-dark: #f8fafc;
+      --color-tip-fg-light: #f8fafc;
+      --color-tip-fg-dark: #0f172a;
+
+      --color-bg: var(--color-bg-light);
+      --color-surface: var(--color-surface-light);
+      --color-surface-subtle: var(--color-surface-subtle-light);
+      --color-text: var(--color-text-light);
+      --color-muted: var(--color-muted-light);
+      --color-border: var(--color-border-light);
+      --color-border-strong: var(--color-border-strong-light);
+      --color-accent: var(--color-accent-light);
+      --color-accent-hover: var(--color-accent-hover-light);
+      --color-accent-contrast: var(--color-accent-contrast-light);
+      --color-accent-bg: var(--color-accent-bg-light);
+      --color-accent-fg: var(--color-accent-fg-light);
+      --color-success: var(--color-success-light);
+      --color-success-bg: var(--color-success-bg-light);
+      --color-success-fg: var(--color-success-fg-light);
+      --color-error: var(--color-error-light);
+      --color-error-bg: var(--color-error-bg-light);
+      --color-error-fg: var(--color-error-fg-light);
+      --color-tip-bg: var(--color-tip-bg-light);
+      --color-tip-fg: var(--color-tip-fg-light);
+      --color-focus: var(--color-accent);
+
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --radius-md: 0.625rem;
+      --radius-lg: 0.875rem;
+      --space-page: clamp(1rem, 3.5vw, 2rem);
+      --max-width: 52rem;
+
+      accent-color: var(--color-accent);
+      scrollbar-color: var(--color-border-strong) var(--color-bg);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --color-bg: var(--color-bg-dark);
+        --color-surface: var(--color-surface-dark);
+        --color-surface-subtle: var(--color-surface-subtle-dark);
+        --color-text: var(--color-text-dark);
+        --color-muted: var(--color-muted-dark);
+        --color-border: var(--color-border-dark);
+        --color-border-strong: var(--color-border-strong-dark);
+        --color-accent: var(--color-accent-dark);
+        --color-accent-hover: var(--color-accent-hover-dark);
+        --color-accent-contrast: var(--color-accent-contrast-dark);
+        --color-accent-bg: var(--color-accent-bg-dark);
+        --color-accent-fg: var(--color-accent-fg-dark);
+        --color-success: var(--color-success-dark);
+        --color-success-bg: var(--color-success-bg-dark);
+        --color-success-fg: var(--color-success-fg-dark);
+        --color-error: var(--color-error-dark);
+        --color-error-bg: var(--color-error-bg-dark);
+        --color-error-fg: var(--color-error-fg-dark);
+        --color-tip-bg: var(--color-tip-bg-dark);
+        --color-tip-fg: var(--color-tip-fg-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --color-bg: light-dark(var(--color-bg-light), var(--color-bg-dark));
+        --color-surface: light-dark(var(--color-surface-light), var(--color-surface-dark));
+        --color-surface-subtle: light-dark(var(--color-surface-subtle-light), var(--color-surface-subtle-dark));
+        --color-text: light-dark(var(--color-text-light), var(--color-text-dark));
+        --color-muted: light-dark(var(--color-muted-light), var(--color-muted-dark));
+        --color-border: light-dark(var(--color-border-light), var(--color-border-dark));
+        --color-border-strong: light-dark(var(--color-border-strong-light), var(--color-border-strong-dark));
+        --color-accent: light-dark(var(--color-accent-light), var(--color-accent-dark));
+        --color-accent-hover: light-dark(var(--color-accent-hover-light), var(--color-accent-hover-dark));
+        --color-accent-contrast: light-dark(var(--color-accent-contrast-light), var(--color-accent-contrast-dark));
+        --color-accent-bg: light-dark(var(--color-accent-bg-light), var(--color-accent-bg-dark));
+        --color-accent-fg: light-dark(var(--color-accent-fg-light), var(--color-accent-fg-dark));
+        --color-success: light-dark(var(--color-success-light), var(--color-success-dark));
+        --color-success-bg: light-dark(var(--color-success-bg-light), var(--color-success-bg-dark));
+        --color-success-fg: light-dark(var(--color-success-fg-light), var(--color-success-fg-dark));
+        --color-error: light-dark(var(--color-error-light), var(--color-error-dark));
+        --color-error-bg: light-dark(var(--color-error-bg-light), var(--color-error-bg-dark));
+        --color-error-fg: light-dark(var(--color-error-fg-light), var(--color-error-fg-dark));
+        --color-tip-bg: light-dark(var(--color-tip-bg-light), var(--color-tip-bg-dark));
+        --color-tip-fg: light-dark(var(--color-tip-fg-light), var(--color-tip-fg-dark));
+      }
+    }
+
+    @media (forced-colors: active) {
+      :root {
+        --color-border: CanvasText;
+        --color-border-strong: ButtonText;
+        --color-accent: LinkText;
+        --color-focus: Highlight;
+      }
+    }
+
+    @layer reset {
+      html, body, header, main, footer, section, figure, figcaption, ul, ol, li,
+      div, span, h1, h2, p, a, button, code, details, summary, img, svg {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      h1, h2, p, figure, ul, ol {
+        margin-block: 0;
+      }
+
+      img {
+        display: block;
+        max-inline-size: 100%;
+        block-size: auto;
+      }
+
+      button {
+        font: inherit;
+      }
+    }
+
+    @layer base {
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-text);
+        font-family: var(--font-sans);
+        font-size: clamp(1rem, 0.94rem + 0.3vw, 1.1875rem);
+        line-height: 1.55;
+        padding-inline: var(--space-page);
+        padding-block: clamp(1rem, 2.5vw, 2rem) 2rem;
+      }
+
+      a:any-link {
+        color: var(--color-accent);
+        text-decoration-thickness: 1.5px;
+        text-underline-offset: 0.2em;
+      }
+
+      a:any-link:hover {
+        color: var(--color-accent-hover);
+      }
+
+      :where(a:any-link, button, summary, [tabindex="-1"]) {
+        scroll-margin-block: 4.5rem;
+      }
+
+      :where(a:any-link, button, summary):focus-visible {
+        outline: 4px solid var(--color-focus);
+        outline-offset: 4px;
+      }
+
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.9em;
+      }
+
+      h1 {
+        font-size: clamp(1.7rem, 1.3rem + 1.8vw, 2.35rem);
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.01em;
+      }
+
+      p, li {
+        max-inline-size: 68ch;
+      }
+    }
+
+    @layer components {
+      .shell {
+        max-inline-size: var(--max-width);
+        margin-inline: auto;
+      }
+
+      .skip-link {
+        position: fixed;
+        inset-block-start: 0.75rem;
+        inset-inline-start: 0.75rem;
+        z-index: 20;
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        border: 2px solid var(--color-accent);
+        border-radius: var(--radius-md);
+        padding-block: 0.5rem;
+        padding-inline: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .site-header {
+        display: flex;
+        flex-direction: column;
+        gap: 0.625rem;
+        margin-block-end: 1.35rem;
+      }
+
+      .eyebrow-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        color: var(--color-accent-fg);
+        background-color: var(--color-accent-bg);
+        border: 1px solid var(--color-border);
+        border-radius: 999px;
+        padding-block: 0.25rem;
+        padding-inline: 0.75rem;
+      }
+
+      .repo-link {
+        font-size: 0.9375rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        min-block-size: 44px;
+      }
+
+      .lead {
+        font-size: 1.0625rem;
+        color: var(--color-muted);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 1.75rem;
+      }
+
+      .section {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .link-card {
+        container-type: inline-size;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        corner-shape: squircle;
+        padding: 1.125rem;
+      }
+
+      .link-card:has(:focus-visible) {
+        border-color: var(--color-focus);
+        box-shadow: 0 0 0 3px var(--color-accent-bg);
+      }
+
+      .link-card.recommended {
+        border-color: var(--color-accent);
+        border-width: 2px;
+      }
+
+      .link-card-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+
+      .link-title-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .link-title {
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        color: var(--color-success-fg);
+        background-color: var(--color-success-bg);
+        border: 1px solid var(--color-success);
+        border-radius: 999px;
+        padding-block: 0.15rem;
+        padding-inline: 0.55rem;
+      }
+
+      .link-note {
+        font-size: 0.9rem;
+        color: var(--color-muted);
+      }
+
+      .url-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.625rem;
+      }
+
+      .url-code {
+        flex: 1 1 16rem;
+        min-inline-size: 0;
+        font-size: clamp(0.875rem, 0.82rem + 0.25vw, 1.05rem);
+        background-color: var(--color-surface-subtle);
+        border: 1px solid var(--color-border-strong);
+        border-radius: var(--radius-md);
+        padding-block: 0.6rem;
+        padding-inline: 0.75rem;
+        overflow-wrap: anywhere;
+        color: var(--color-text);
+        line-height: 1.4;
+        user-select: all;
+      }
+
+      .card-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 0.875rem;
+      }
+
+      .card-actions a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 44px;
+      }
+
+      .copy {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        flex: none;
+      }
+
+      .copy-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        min-inline-size: 48px;
+        min-block-size: 48px;
+        padding-block: 0.6rem;
+        padding-inline: 1.1rem;
+        border: 1px solid var(--color-border-strong);
+        border-radius: var(--radius-md);
+        corner-shape: squircle;
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .link-card.recommended .copy-button {
+        background-color: var(--color-accent);
+        color: var(--color-accent-contrast);
+        border-color: var(--color-accent);
+      }
+
+      .copy-button:hover {
+        border-color: var(--color-accent);
+        color: var(--color-accent-hover);
+      }
+
+      .link-card.recommended .copy-button:hover {
+        background-color: var(--color-accent-hover);
+        border-color: var(--color-accent-hover);
+        color: var(--color-accent-contrast);
+      }
+
+      .copy-button[data-copied] {
+        background-color: var(--color-success-bg);
+        color: var(--color-success-fg);
+        border-color: var(--color-success);
+      }
+
+      .link-card.recommended .copy-button[data-copied] {
+        background-color: var(--color-success-bg);
+        color: var(--color-success-fg);
+        border-color: var(--color-success);
+      }
+
+      .copy-button[data-failed] {
+        background-color: var(--color-error-bg);
+        color: var(--color-error-fg);
+        border-color: var(--color-error);
+      }
+
+      .copy-button .icon-check {
+        display: none;
+      }
+
+      .copy-button[data-copied] .icon-copy {
+        display: none;
+      }
+
+      .copy-button[data-copied] .icon-check {
+        display: block;
+      }
+
+      .tip {
+        position: absolute;
+        inset-block-end: calc(100% + 0.45rem);
+        inset-inline-end: 0;
+        z-index: 10;
+        background-color: var(--color-tip-bg);
+        color: var(--color-tip-fg);
+        border: 1px solid var(--color-border-strong);
+        border-radius: 0.45rem;
+        padding-block: 0.25rem;
+        padding-inline: 0.6rem;
+        font-size: 0.8rem;
+        font-weight: 600;
+        white-space: nowrap;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.15s ease;
+      }
+
+      .copy-button:is([data-copied], [data-failed]) + .tip {
+        opacity: 1;
+      }
+
+      @container (max-inline-size: 32rem) {
+        .url-row {
+          flex-direction: column;
+          align-items: stretch;
+        }
+
+        .url-code {
+          flex: 0 0 auto;
+        }
+
+        .copy,
+        .copy-button {
+          inline-size: 100%;
+        }
+
+        .tip {
+          inset-block-start: calc(100% + 0.45rem);
+          inset-block-end: auto;
+          inset-inline-start: auto;
+          inset-inline-end: 0;
+          translate: none;
+        }
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .copy-button[data-copied] .icon-check {
+          animation: pop-in 0.2s ease;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .tip {
+          transition: opacity 0.1s linear;
+        }
+      }
+
+      @keyframes pop-in {
+        from {
+          transform: scale(0.75);
+          opacity: 0.4;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+        gap: 0.875rem;
+        list-style: none;
+        padding: 0;
+      }
+
+      .feature-card {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        corner-shape: squircle;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .feature-title {
+        font-weight: 700;
+        font-size: 0.98rem;
+      }
+
+      .feature-text {
+        font-size: 0.9rem;
+        color: var(--color-muted);
+      }
+
+      .stats-figure {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .stats-figure img {
+        inline-size: 100%;
+        block-size: auto;
+        aspect-ratio: 760 / 205;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--color-border);
+      }
+
+      .stats-figure figcaption {
+        font-size: 0.85rem;
+        color: var(--color-muted);
+      }
+
+      .disclosure-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.625rem;
+      }
+
+      details {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        corner-shape: squircle;
+      }
+
+      details:has(> summary:focus-visible) {
+        border-color: var(--color-focus);
+        box-shadow: 0 0 0 3px var(--color-accent-bg);
+      }
+
+      summary {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        min-block-size: 44px;
+        padding-block: 0.75rem;
+        padding-inline: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        border-radius: var(--radius-lg);
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      summary::before {
+        content: "";
+        inline-size: 1em;
+        block-size: 1em;
+        flex-shrink: 0;
+        background-color: currentColor;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+        rotate: -90deg;
+      }
+
+      summary:dir(rtl)::before {
+        rotate: 90deg;
+      }
+
+      details[open] > summary::before {
+        rotate: 0deg;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        summary::before {
+          transition: rotate 0.2s ease;
+        }
+      }
+
+      @media (forced-colors: active) {
+        summary::before {
+          mask: none;
+          -webkit-mask: none;
+          background-color: transparent;
+          content: "▸";
+          rotate: none;
+          inline-size: auto;
+          block-size: auto;
+          font-size: 0.9em;
+        }
+
+        details[open] > summary::before {
+          content: "▾";
+        }
+
+        .link-card.recommended {
+          border-color: Highlight;
+        }
+
+        .link-card:has(:focus-visible),
+        details:has(> summary:focus-visible) {
+          border-color: Highlight;
+          box-shadow: none;
+        }
+
+        .copy-button {
+          border-color: ButtonText;
+        }
+      }
+
+      details::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+      }
+
+      details:not([open])::details-content {
+        block-size: 0;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        details::details-content {
+          transition: block-size, content-visibility, display;
+          transition-duration: 0.25s;
+          transition-timing-function: ease-in-out;
+          transition-behavior: allow-discrete;
+        }
+      }
+
+      .details-body {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        padding-block: 0 1rem;
+        padding-inline: 1rem;
+        color: var(--color-muted);
+        font-size: 0.95rem;
+      }
+
+      .details-body ol,
+      .details-body ul {
+        padding-inline-start: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .legacy-item {
+        container-type: inline-size;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .legacy-label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--color-text);
+      }
+
+      .site-footer {
+        margin-block-start: 2.75rem;
+        padding-block-start: 1.25rem;
+        border-block-start: 1px solid var(--color-border);
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        font-size: 0.875rem;
+        color: var(--color-muted);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1.125rem;
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-links a {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 44px;
+      }
+    }
+
+    @layer utilities {
+      .visually-hidden:where(:not(:focus-within, :active)) {
+        position: absolute !important;
+        clip-path: inset(50%) !important;
+        overflow: hidden !important;
+        width: 1px !important;
+        height: 1px !important;
+        margin: -1px !important;
+        padding: 0 !important;
+        border: 0 !important;
+        white-space: nowrap !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <a href="#main-title" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+    <header class="site-header">
+      <div class="eyebrow-row">
+        <span class="eyebrow">XMLTV · PT-BR · Atualizado a cada 12h</span>
+        <a class="repo-link" href="https://github.com/CesarOvies/epg">
+          Ver repositório no GitHub
+        </a>
+      </div>
+      <h1 id="main-title" tabindex="-1">EPG-AutoAdjusted</h1>
+      <p class="lead">
+        Guia Eletrônico de Programação (XMLTV) gratuito para canais brasileiros, atualizado automaticamente na nuvem e compatível com qualquer lista M3U sem edição manual.
+      </p>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="links-heading">
+        <h2 id="links-heading">Links diretos para o player</h2>
+
+        <article class="link-card recommended">
+          <div class="link-card-head">
+            <div class="link-title-group">
+              <span class="link-title">XMLTV Compactado (.gz)</span>
+              <span class="badge">Recomendado</span>
+            </div>
+            <span class="link-note">~10x mais leve e rápido</span>
+          </div>
+          <div class="url-row">
+            <code id="url-gz" class="url-code">https://cesarovies.github.io/epg/epg.gz</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="url-gz">
+                <svg class="icon-copy" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Copiar link<span class="visually-hidden"> XMLTV compactado (.gz)</span></span>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+          <div class="card-actions">
+            <a href="epg.gz">Baixar arquivo .gz</a>
+          </div>
+        </article>
+
+        <article class="link-card">
+          <div class="link-card-head">
+            <div class="link-title-group">
+              <span class="link-title">XMLTV Descomprimido (.xml)</span>
+            </div>
+            <span class="link-note">Para players antigos sem suporte a GZip</span>
+          </div>
+          <div class="url-row">
+            <code id="url-xml" class="url-code">https://cesarovies.github.io/epg/epg.xml</code>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="url-xml">
+                <svg class="icon-copy" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Copiar link<span class="visually-hidden"> XMLTV descomprimido (.xml)</span></span>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+          <div class="card-actions">
+            <a href="epg.xml">Abrir arquivo .xml</a>
+          </div>
+        </article>
+
+        <details>
+          <summary>Links legados (raw.githubusercontent.com) para fallback</summary>
+          <div class="details-body">
+            <div class="legacy-item">
+              <span class="legacy-label">Compactado (.xml.gz)</span>
+              <div class="url-row">
+                <code id="url-raw-gz" class="url-code">https://raw.githubusercontent.com/CesarOvies/epg/main/output/epg.xml.gz</code>
+                <span class="copy">
+                  <button type="button" class="copy-button" command="--copy" commandfor="url-raw-gz">
+                    <svg class="icon-copy" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="icon-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Copiar link<span class="visually-hidden"> legado compactado (raw.githubusercontent.com)</span></span>
+                  </button>
+                  <span class="tip" role="status"></span>
+                </span>
+              </div>
+            </div>
+
+            <div class="legacy-item">
+              <span class="legacy-label">Descomprimido (.xml)</span>
+              <div class="url-row">
+                <code id="url-raw-xml" class="url-code">https://raw.githubusercontent.com/CesarOvies/epg/main/output/epg.xml</code>
+                <span class="copy">
+                  <button type="button" class="copy-button" command="--copy" commandfor="url-raw-xml">
+                    <svg class="icon-copy" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="icon-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Copiar link<span class="visually-hidden"> legado descomprimido (raw.githubusercontent.com)</span></span>
+                  </button>
+                  <span class="tip" role="status"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="about-heading">
+        <h2 id="about-heading">Para que serve o projeto</h2>
+        <ul class="feature-grid" role="list">
+          <li class="feature-card">
+            <span class="feature-title">Coleta multi-fonte em cascata</span>
+            <p class="feature-text">Consulta Claro TV+ (fonte primária) e Vivo Play (fallback e complemento) em C# / .NET 10 sem dependências externas, com fuso de Brasília (<code>-0300</code>).</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-title">Auto-ajuste M3U sem edição</span>
+            <p class="feature-text">Expande dezenas de <code>&lt;display-name&gt;</code> por canal (<code>SD</code>, <code>HD</code>, <code>FHD</code>, <code>4K</code>, <code>UHD</code>, <code>H265</code>, <code>FHD¹</code>, <code>HD²</code>, abreviações e afiliadas regionais) via <code>aliases.json</code>.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-title">Atualização autônoma e segura</span>
+            <p class="feature-text">Executa a cada 12 horas no GitHub Actions com trava de segurança (Safety Gate) para nunca publicar grade vazia ou quebrada.</p>
+          </li>
+        </ul>
+
+        <figure class="stats-figure">
+          <img src="stats.svg" alt="Painel de status do EPG-AutoAdjusted com taxa de sucesso das execuções, total de canais ativos e programas na grade" width="760" height="205" decoding="async">
+          <figcaption>Painel de execuções atualizado automaticamente pelo GitHub Actions junto com a grade XMLTV.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section accordion" aria-labelledby="guide-heading">
+        <h2 id="guide-heading">Como usar e perguntas frequentes</h2>
+        <div class="disclosure-list">
+          <details open>
+            <summary>Como configurar no TiviMate, IPTV Smarters, Kodi ou Jellyfin</summary>
+            <div class="details-body">
+              <ol>
+                <li>Abra as <strong>Configurações</strong> do player &rarr; <strong>EPG (Guia de TV)</strong> &rarr; <strong>Fontes de EPG</strong>.</li>
+                <li>Adicione uma nova fonte e cole a URL <code>.gz</code> acima.</li>
+                <li>Associe a fonte à sua lista de reprodução e clique em <strong>Atualizar EPG</strong>.</li>
+                <li>O player reconhece automaticamente variações <code>SD</code>, <code>HD</code>, <code>FHD</code>, <code>4K</code>, <code>H265</code> e afiliadas sem alterar sua lista <code>.m3u</code>.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details>
+            <summary>Qual link devo usar no meu player IPTV?</summary>
+            <div class="details-body">
+              <p>Use o link compactado <code>https://cesarovies.github.io/epg/epg.gz</code> (recomendado, cerca de 10x mais leve e rápido). Use <code>https://cesarovies.github.io/epg/epg.xml</code> apenas em players antigos sem suporte a GZip.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Preciso editar minha lista M3U para os canais funcionarem?</summary>
+            <div class="details-body">
+              <p>Não. O gerador normaliza sufixos de resolução e codec (<code>SD</code>, <code>HD</code>, <code>FHD</code>, <code>4K</code>, <code>UHD</code>, <code>H265</code>, <code>FHD¹</code>, <code>HD²</code>), variações com ou sem acento, abreviações e afiliadas regionais, injetando múltiplas tags <code>&lt;display-name&gt;</code> por canal dentro do XMLTV.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Com que frequência a grade é atualizada e de onde vêm os dados?</summary>
+            <div class="details-body">
+              <p>A grade é atualizada automaticamente a cada 12 horas via GitHub Actions com janela de 2 dias no fuso horário de Brasília (<code>-0300</code>). Os dados públicos são coletados em cascata da Claro TV+ (fonte primária) e Vivo Play (fallback e complemento), protegidos por uma trava de segurança (Safety Gate) que exige no mínimo 10 canais e 100 programas.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Este projeto fornece canais ao vivo ou listas M3U?</summary>
+            <div class="details-body">
+              <p>Não. O projeto não fornece, hospeda, transmite nem distribui fluxos de vídeo, áudio, sinais de TV ou listas <code>.m3u</code>/<code>.m3u8</code>. Ele agrega exclusivamente metadados públicos de grade de programação (horários, títulos e sinopses).</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Faltou um canal ou quer rodar seu próprio fork?</summary>
+            <div class="details-body">
+              <ul>
+                <li>Para adicionar apelidos de canais da sua M3U, <a href="https://github.com/CesarOvies/epg/issues/new?template=channel-request.yml">solicite via issue</a> ou edite apenas o arquivo <a href="https://github.com/CesarOvies/epg/blob/main/aliases.json">aliases.json</a>.</li>
+                <li>Para manter sua própria instância grátis no GitHub Actions e GitHub Pages, siga o <a href="https://github.com/CesarOvies/epg/blob/main/CONTRIBUTING.md">guia de fork e contribuição</a>.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Aviso legal: este projeto agrega somente metadados públicos de grade de programação (horários, títulos e sinopses). Não fornece, hospeda ou distribui canais ao vivo ou listas M3U.
+      </p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://github.com/CesarOvies/epg">GitHub</a></li>
+        <li><a href="https://github.com/CesarOvies/epg/issues/new?template=channel-request.yml">Solicitar canal</a></li>
+        <li><a href="llms.txt">llms.txt</a></li>
+        <li><a href="sitemap.xml">sitemap.xml</a></li>
+        <li><a href="https://github.com/CesarOvies/epg/blob/main/LICENSE">Licença MIT</a></li>
+      </ul>
+    </footer>
+  </div>
+
+  <script>
+    const timers = new WeakMap();
+    let lastMessage = '';
+
+    function legacyCopy(text) {
+      const previousFocus = document.activeElement;
+      const field = Object.assign(document.createElement('textarea'), { value: text });
+      field.setAttribute('readonly', '');
+      field.style.cssText = 'position:fixed;inset-block-start:0;opacity:0';
+      document.body.append(field);
+      field.select();
+      field.setSelectionRange(0, text.length);
+      try {
+        return document.execCommand('copy');
+      } finally {
+        field.remove();
+        previousFocus?.focus({ preventScroll: true });
+      }
+    }
+
+    function report(button, ok) {
+      const tip = button.nextElementSibling;
+      if (!tip) return;
+      clearTimeout(timers.get(button));
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      let message = ok ? 'Copiado' : 'Falha ao copiar';
+      if (message === lastMessage) message += '\u00A0';
+      lastMessage = message;
+      tip.textContent = '';
+      void button.offsetWidth;
+      button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+      requestAnimationFrame(() => {
+        tip.textContent = message;
+      });
+      timers.set(button, setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        tip.textContent = '';
+      }, 2000));
+    }
+
+    async function copy(button, target) {
+      const text = target.matches('input, textarea') ? target.value : target.innerText.trim();
+      if (!text) return;
+      try {
+        if (!navigator.clipboard) throw new Error('Clipboard API unavailable');
+        await navigator.clipboard.writeText(text);
+        report(button, true);
+      } catch {
+        report(button, legacyCopy(text));
+      }
+    }
+
+    if ('CommandEvent' in window) {
+      document.addEventListener('command', (event) => {
+        if (event.command === '--copy') copy(event.source, event.target);
+      }, true);
+    } else {
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented) return;
+        const button = event.target.closest('button[command="--copy"]');
+        if (!button) return;
+        const target = document.getElementById(button.getAttribute('commandfor'));
+        if (target) copy(button, target);
+      });
+    }
+
+    if (location.hostname.endsWith('.github.io')) {
+      const path = location.pathname.endsWith('/')
+        ? location.pathname
+        : location.pathname.replace(/[^/]*$/, '');
+      const baseUrl = `${location.origin}${path}`;
+      if (baseUrl !== 'https://cesarovies.github.io/epg/') {
+        const gz = document.getElementById('url-gz');
+        const xml = document.getElementById('url-xml');
+        if (gz) gz.textContent = new URL('epg.gz', baseUrl).href;
+        if (xml) xml.textContent = new URL('epg.xml', baseUrl).href;
+      }
+    }
+  </script>
+</body>
+</html>
