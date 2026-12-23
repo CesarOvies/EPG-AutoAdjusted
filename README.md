@@ -34,15 +34,25 @@ Adicione **uma única vez** no seu player favorito (atualização automática na
 
 | Formato | Recomendação | Link Direto (Copiar e Colar) |
 | :--- | :--- | :--- |
-| 📦 **XMLTV Compactado (`.gz`)** | ⭐ **Recomendado** (~10x mais leve e rápido) | `https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml.gz` |
-| 📄 **XMLTV Descomprimido (`.xml`)** | Para players antigos sem suporte a GZip | `https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml` |
+| 📦 **XMLTV Compactado (`.gz`)** | ⭐ **Recomendado** (~10x mais leve e rápido) | `https://cesarovies.github.io/EPG-AutoAdjusted/epg.gz` |
+| 📄 **XMLTV Descomprimido (`.xml`)** | Para players antigos sem suporte a GZip | `https://cesarovies.github.io/EPG-AutoAdjusted/epg.xml` |
+
+> **Atenção:** a URL do GitHub Pages diferencia maiúsculas e minúsculas no nome do repositório (`EPG-AutoAdjusted`).
+
+<details>
+<summary>🔗 <b>Links legados (<code>raw.githubusercontent.com</code>) — fallback / retrocompatibilidade</b></summary>
+<br />
+
+- Compactado (`.gz`): `https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml.gz`
+- Descomprimido (`.xml`): `https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml`
+</details>
 
 <details>
 <summary>📱 <b>Clique para ver como configurar no TiviMate / IPTV Smarters</b></summary>
 <br />
 
 1. Abra as **Configurações (Settings)** do seu player -> **EPG (Guia de TV)** -> **Fontes de EPG (EPG Sources)**.
-2. Clique em **Adicionar Fonte (Add Source)** e cole a URL `.xml.gz` acima.
+2. Clique em **Adicionar Fonte (Add Source)** e cole a URL `.gz` acima.
 3. Defina essa fonte como **Padrão** na sua lista de reprodução e clique em **Atualizar EPG**.
 4. **Pronto!** O player vai associar automaticamente canais `SD`, `HD`, `FHD`, `4K`, `H265`, `FHD¹` e afiliadas sem que você precise editar sua lista `.m3u`.
 </details>
@@ -65,7 +75,7 @@ flowchart LR
     end
 
     subgraph Output["📦 Publicação GitHub Actions (12h)"]
-        X["output/epg.xml.gz\noutput/epg.xml"]
+        X["output/epg.xml.gz\noutput/epg.xml\n(GitHub Pages: epg.gz / epg.xml)"]
         D["output/stats.svg\n(Painel Automático)"]
     end
 
@@ -95,7 +105,8 @@ Quer rodar uma instância **100% independente** na sua própria conta do GitHub?
 1. Clique no botão [**Fork**](https://github.com/CesarOvies/EPG-AutoAdjusted/fork) no topo direito desta página.
 2. No seu repositório criado, vá na aba **Actions** e clique em **"I understand my workflows, go ahead and enable them"**.
 3. Em **Settings -> Actions -> General -> Workflow permissions**, selecione **"Read and write permissions"** e salve.
-4. O código já detecta automaticamente o nome do seu repositório via `GITHUB_REPOSITORY`, atualizando o seu próprio `epg.xml.gz` e o seu próprio gráfico `stats.svg` a cada 12h!
+4. Em **Settings -> Pages -> Build and deployment -> Source**, selecione **"GitHub Actions"** para ativar a URL curta (`https://<seu-usuario>.github.io/EPG-AutoAdjusted/epg.gz`).
+5. O código já detecta automaticamente o nome do seu repositório via `GITHUB_REPOSITORY`, atualizando o seu próprio `epg.gz` e o seu próprio gráfico `stats.svg` a cada 12h!
 
 👉 Veja o passo a passo completo em [**CONTRIBUTING.md**](CONTRIBUTING.md).
 
