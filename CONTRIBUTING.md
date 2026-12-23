@@ -14,14 +14,14 @@ Você pode rodar este projeto na sua própria conta do GitHub **100% grátis** s
 4. Acesse **Settings -> Pages -> Build and deployment -> Source** e selecione **"GitHub Actions"** para ativar a URL curta do GitHub Pages.
 5. Pronto! O seu GitHub Actions vai atualizar seu próprio arquivo a cada 12h (ou quando você clicar em **Run workflow**) e o painel `output/stats.svg` usará automaticamente os dados do seu repositório.
 
-Sua URL própria ficará disponível em (lembre-se de manter o casing `EPG-AutoAdjusted`):
+Sua URL própria ficará disponível em:
 ```text
-https://<SEU_USUARIO>.github.io/EPG-AutoAdjusted/epg.gz
+https://<SEU_USUARIO>.github.io/epg/epg.gz
 ```
 
 Fallback legado (`raw.githubusercontent.com`):
 ```text
-https://raw.githubusercontent.com/<SEU_USUARIO>/EPG-AutoAdjusted/main/output/epg.xml.gz
+https://raw.githubusercontent.com/<SEU_USUARIO>/epg/main/output/epg.xml.gz
 ```
 
 ---
