@@ -1,0 +1,44 @@
+# EPG-AutoAdjusted
+
+> Guia Eletrônico de Programação (EPG) gratuito em formato XMLTV para canais brasileiros (abertos e fechados), atualizado automaticamente a cada 12 horas via GitHub Actions e retrocompatível com qualquer lista M3U sem edição manual.
+
+## Links Diretos (XMLTV)
+
+- [XMLTV Compactado (.gz) — Recomendado](https://cesarovies.github.io/epg/epg.gz): ~10x mais leve e rápido; ideal para a maioria dos players IPTV.
+- [XMLTV Descomprimido (.xml)](https://cesarovies.github.io/epg/epg.xml): para players antigos sem suporte a GZip.
+- [Fallback legado compactado (raw.githubusercontent.com)](https://raw.githubusercontent.com/CesarOvies/epg/main/output/epg.xml.gz)
+- [Fallback legado descomprimido (raw.githubusercontent.com)](https://raw.githubusercontent.com/CesarOvies/epg/main/output/epg.xml)
+- [Painel de Status (SVG)](https://cesarovies.github.io/epg/stats.svg)
+
+## Sobre o Projeto
+
+- Cobertura: canais brasileiros abertos e fechados, janela de 2 dias, fuso horário de Brasília (`-0300`).
+- Auto-ajuste M3U: remove sufixos da operadora e expande dezenas de tags `<display-name>` por canal (`SD`, `HD`, `FHD`, `4K`, `UHD`, `H265`, `FHD¹`, `HD²`, variações com/sem acento, abreviações e afiliadas regionais) usando `aliases.json`.
+- Motor: C# / .NET 10, zero pacotes NuGet externos no projeto principal (`src/EpgGenerator`).
+- Confiabilidade: Safety Gate impede sobrescrita se a coleta retornar menos de 10 canais ou 100 programas.
+
+## Players Compatíveis
+
+- TiviMate
+- IPTV Smarters
+- Kodi (PVR IPTV Simple Client)
+- Jellyfin
+- Qualquer player IPTV ou servidor de mídia com suporte a XMLTV (`.gz` ou `.xml`)
+
+## Arquitetura e Atualização
+
+- Fonte primária: Claro TV+ API pública.
+- Fonte secundária / fallback: Vivo Play API pública (preenche canais ausentes ou assume se a fonte primária falhar).
+- Agendamento: GitHub Actions a cada 12 horas (`00:00` e `12:00 UTC`).
+
+## Código-Fonte e Contribuição
+
+- [Repositório no GitHub](https://github.com/CesarOvies/epg)
+- [Solicitar canal ou apelido](https://github.com/CesarOvies/epg/issues/new?template=channel-request.yml)
+- [aliases.json (mapeamento de apelidos)](https://github.com/CesarOvies/epg/blob/main/aliases.json)
+- [Guia de fork e contribuição](https://github.com/CesarOvies/epg/blob/main/CONTRIBUTING.md)
+- [Licença MIT](https://github.com/CesarOvies/epg/blob/main/LICENSE)
+
+## Aviso Legal
+
+Este projeto não fornece, não hospeda, não transmite e não distribui fluxos de vídeo, áudio, sinais de TV ou listas de reprodução (`.m3u` / `.m3u8`). Agrega exclusivamente metadados públicos de grade de programação (horários, títulos e sinopses) para fins informativos.

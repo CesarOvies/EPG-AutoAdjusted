@@ -46,6 +46,7 @@ jobs:
       - name: Prepare GitHub Pages bundle
         run: |
           mkdir -p _site
+          cp -r site/. _site/
           cp output/epg.xml.gz _site/epg.gz
           cp output/epg.xml.gz _site/epg.xml.gz
           cp output/epg.xml _site/epg.xml
