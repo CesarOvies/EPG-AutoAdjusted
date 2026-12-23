@@ -13,7 +13,7 @@ public sealed record WorkflowStats(
 
 public static class StatsSvgWriter
 {
-    private const string DefaultRepo = "CesarOvies/EPG-AutoAdjusted";
+    private const string DefaultRepo = "CesarOvies/epg";
 
     public static async Task<WorkflowStats> FetchWorkflowStatsAsync(HttpClient http, CancellationToken ct = default)
     {
