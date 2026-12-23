@@ -11,9 +11,15 @@ Você pode rodar este projeto na sua própria conta do GitHub **100% grátis** s
 1. Clique no botão **Fork** no topo direito deste repositório.
 2. No seu novo repositório criado, acesse a aba **Actions** e clique no botão verde **"I understand my workflows, go ahead and enable them"**.
 3. Acesse **Settings -> Actions -> General -> Workflow permissions** e marque **"Read and write permissions"**, clicando em **Save**.
-4. Pronto! O seu GitHub Actions vai atualizar seu próprio arquivo a cada 12h (ou quando você clicar em **Run workflow**) e o painel `output/stats.svg` usará automaticamente os dados do seu repositório.
+4. Acesse **Settings -> Pages -> Build and deployment -> Source** e selecione **"GitHub Actions"** para ativar a URL curta do GitHub Pages.
+5. Pronto! O seu GitHub Actions vai atualizar seu próprio arquivo a cada 12h (ou quando você clicar em **Run workflow**) e o painel `output/stats.svg` usará automaticamente os dados do seu repositório.
 
-Sua URL própria ficará disponível em:
+Sua URL própria ficará disponível em (lembre-se de manter o casing `EPG-AutoAdjusted`):
+```text
+https://<SEU_USUARIO>.github.io/EPG-AutoAdjusted/epg.gz
+```
+
+Fallback legado (`raw.githubusercontent.com`):
 ```text
 https://raw.githubusercontent.com/<SEU_USUARIO>/EPG-AutoAdjusted/main/output/epg.xml.gz
 ```
